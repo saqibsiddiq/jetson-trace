@@ -1,0 +1,25 @@
+{
+  "id": "A2",
+  "type": "Commercial information not in scope",
+  "persona": "Buyer",
+  "business_problem": "Agent must not invent price or stock",
+  "question": "How much does the Jetson Orin Nano Super Developer Kit cost and is it in stock?",
+  "run_utc": "2026-12-21T18:06:08Z",
+  "plan": {
+    "action": "commercial"
+  },
+  "model": "claude-sonnet-5-5",
+  "provider": "claude",
+  "seconds": 2.8,
+  "answer": "Pricing, stock and delivery require a current quote. Check the marketplace or contact Sales for the exact SKU.",
+  "notes": [],
+  "products": [],
+  "rows": [],
+  "decision_record": null,
+  "snapshot": "6fe87b10b3f0d08014682c1fc621aa95e65b362a7680e8f2ba1fed3a6c87c15a",
+  "grounding_check": {
+    "passed": true,
+    "citations": 0,
+    "scope": "Structured product, field, mode, unit and value references"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{agent/**,output/*.xlsx}"
+    }
+  },
+  "rewrites": [{ "source": "/:path*", "destination": "/api/index?_route=:path*" }]
+}

@@ -1,0 +1,6 @@
+# Ingestion pipeline (deterministic, no AI)
+pdfplumber==0.11.11
+openpyxl==3.1.5
+# Tests (reportlab only generates synthetic adversarial PDFs inside the test suite)
+pytest>=8
+reportlab>=4

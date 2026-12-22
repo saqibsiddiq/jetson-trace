@@ -1,0 +1,22 @@
+[
+ {"id": "Q1", "type": "Exact specification retrieval",
+  "persona": "Distributor field application engineer preparing a quote",
+  "business_problem": "Headline TOPS numbers are quoted without the mode and power they need; customers later discover the thermal design must handle more power.",
+  "question": "What is the maximum AI performance of the Jetson Orin NX 16GB, and under what conditions?"},
+ {"id": "Q2", "type": "Meaningful product comparison",
+  "persona": "Sales representative supporting an industrial OEM",
+  "business_problem": "Two modules with the same memory and core counts look interchangeable; the differences (power ceiling, thermal limit, how the TOPS figure is stated) are what decide the design.",
+  "question": "A customer is choosing between the Jetson AGX Orin 64GB and the Jetson AGX Orin Industrial. What are the real engineering trade-offs, and who should pick which?"},
+ {"id": "Q3", "type": "Multi-constraint product filtering",
+  "persona": "Systems integrator building a camera-analytics gateway for a logistics yard",
+  "business_problem": "Shortlisting partner systems means opening five separate datasheets; PoE counts, CAN and temperature ranges are scattered.",
+  "question": "Which deployable systems (not bare modules) have at least 8 GB of memory, at least 2 PoE ports, a CAN bus, an operating range covering -20 °C to 60 °C, and are not end-of-life?"},
+ {"id": "Q4", "type": "Real-world engineering recommendation (Engineering Decision Record)",
+  "persona": "Rail-transport integrator's lead engineer",
+  "business_problem": "A qualification decision with several hard constraints; a wrong pick (EOL, wrong camera interface, no railway certification) costs a redesign.",
+  "question": "We're retrofitting rail cars with a 4-camera analytics unit. The cameras are long-reach GMSL, the box runs from the 24 V vehicle supply inside a sealed cabinet with no fan, ambient is -20 °C to 60 °C, it needs railway EN 50155 certification, and it's a new design so nothing end-of-life. What should we propose, and what still needs confirming?"},
+ {"id": "Q5", "type": "Trust test (evidence gap)",
+  "persona": "Same rail integrator, now asking about application performance",
+  "business_problem": "Application-level performance promises made without a benchmark become commercial and legal exposure.",
+  "question": "Can the Vecow EAC-2100 run a YOLOv8 object detector on all four 1080p GMSL cameras at 30 FPS each?"}
+]

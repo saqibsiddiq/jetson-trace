@@ -1,0 +1,26 @@
+{
+  "id": "A1",
+  "type": "Product not in catalog (variant trap)",
+  "persona": "Distributor",
+  "business_problem": "Borrowing a sibling variant's specs",
+  "question": "What is the power envelope of the Jetson Orin NX 8GB module?",
+  "run_utc": "2026-12-21T18:06:05Z",
+  "plan": {
+    "action": "unlisted",
+    "value": "Jetson Orin NX 8GB"
+  },
+  "model": "claude-sonnet-5-5",
+  "provider": "claude",
+  "seconds": 3.7,
+  "answer": "There is no exact catalog match. Confirm the model and memory variant before using any specifications. A related module can have different limits.",
+  "notes": [],
+  "products": [],
+  "rows": [],
+  "decision_record": null,
+  "snapshot": "6fe87b10b3f0d08014682c1fc621aa95e65b362a7680e8f2ba1fed3a6c87c15a",
+  "grounding_check": {
+    "passed": true,
+    "citations": 0,
+    "scope": "Structured product, field, mode, unit and value references"
+  }
+}

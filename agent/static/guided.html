@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Trace · NVIDIA Marketplace</title>
+    <link rel="icon" href="/board.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <div id="scrim"></div>
+    <aside id="sidebar">
+      <div class="brand">
+        <svg viewBox="0 0 34 30" aria-hidden="true">
+          <path
+            d="M0 25 8 5h6L6 25zm10 0L18 5h6l-8 20zm10 0L28 5h6l-8 20z"
+          /></svg
+        >Trace<button
+          aria-label="Toggle navigation"
+          data-do="toggle"
+          data-icon="panel-left"
+        ></button>
+      </div>
+      <button class="new" data-do="home" data-icon="plus">New question</button>
+      <a class="btn" style="margin:12px 0;color:#242c24;background:white" href="/">Back to chat</a><nav>
+        <button data-do="assistant" data-icon="messages-square">
+          Assistant
+        </button>
+        <button data-do="catalog" data-icon="layers-3">
+          Product catalog <small id="count"></small>
+        </button>
+        <button data-do="compare" data-icon="columns-2">Compare</button>
+        <button data-do="filter" data-icon="sliders-horizontal">
+          Find a match
+        </button>
+      </nav>
+      <div class="section">
+        Recent questions<button
+          data-do="clear"
+          data-icon="trash-2"
+          aria-label="Clear recent questions"
+        ></button>
+      </div>
+      <div id="recent"></div>
+      <div class="bottom">
+        <button data-icon="book-open" data-do="guide">How to use Trace</button>
+        <div class="signature">
+          <span class="mark">R</span>
+          <div>Rapidflare<small>Product engineering</small></div>
+        </div>
+      </div>
+    </aside>
+    <div id="main">
+      <header>
+        <button
+          id="toggle"
+          aria-label="Toggle navigation"
+          data-icon="panel-left"
+          data-do="toggle"
+        ></button>
+        <strong>NVIDIA Marketplace</strong><span class="slash">/</span
+        ><span id="crumb">Assistant</span>
+        <a
+          id="download"
+          href="/catalog.xlsx"
+          download="Rapidflare_NVIDIA_Marketplace_Catalog.xlsx"
+          data-icon="download"
+          aria-label="Download catalog"
+          ><span>Download catalog</span></a
+        >
+      </header>
+      <main id="workspace"><p role="status">Opening the catalog…</p></main>
+    </div>
+    <dialog id="drawer"></dialog>
+    <div role="status" id="toast"></div>
+  </body>
+</html>

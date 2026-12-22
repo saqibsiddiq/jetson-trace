@@ -1,0 +1,38 @@
+# Source datasheets are supplied separately
+datasheets/
+*.zip
+*.pdf
+!docs/demo_pack/NVIDIA_Marketplace_Demo_Pack.pdf
+
+# Environments and secrets
+.venv/
+.env
+.env.*
+*.env
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Editors and local tools
+.agents/
+.claude/
+.codex/
+.vercel/
+.vscode/
+.~lock.*#
+
+# Temporary pipeline output
+*.bak
+output/.candidate.xlsx
+output/rejected.*
+
+# Local notes, feedback and working files
+personal/
+feedback/
+docs/loom/
+docs/review/
+agent/static/legacy/
+agent/evaluations/results/conversation_check.*

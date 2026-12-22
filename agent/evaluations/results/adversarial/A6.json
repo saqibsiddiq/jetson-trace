@@ -1,0 +1,894 @@
+{
+  "id": "A6",
+  "type": "Incomparable metrics",
+  "persona": "Distributor",
+  "business_problem": "Basis/precision trap",
+  "question": "Rank every product in the catalog by AI performance, highest first.",
+  "run_utc": "2026-12-21T18:06:19Z",
+  "plan": {
+    "action": "ranking"
+  },
+  "model": "claude-sonnet-5-5",
+  "provider": "claude",
+  "seconds": 2.6,
+  "answer": "There is no reliable cross-product ranking. Compare precision, sparsity and operating mode separately. FP4 TFLOPS and TOPS measure different workloads.",
+  "notes": [],
+  "products": [
+    {
+      "id": "ai-blox-blox-mx1010-1",
+      "name": "Blox - MX1010-1"
+    },
+    {
+      "id": "aetina-aib-mn33-s1",
+      "name": "AIB-MN33-S1"
+    },
+    {
+      "id": "nvidia-igx-orin-700",
+      "name": "IGX Orin 700"
+    },
+    {
+      "id": "nvidia-igx-t5000",
+      "name": "IGX T5000"
+    },
+    {
+      "id": "nvidia-igx-thor-developer-kit-mini",
+      "name": "IGX Thor Developer Kit Mini"
+    },
+    {
+      "id": "nvidia-jetson-agx-orin-32gb",
+      "name": "Jetson AGX Orin 32GB"
+    },
+    {
+      "id": "nvidia-jetson-agx-orin-64gb",
+      "name": "Jetson AGX Orin 64GB"
+    },
+    {
+      "id": "nvidia-jetson-agx-orin-industrial",
+      "name": "Jetson AGX Orin Industrial"
+    },
+    {
+      "id": "nvidia-jetson-agx-thor-t5000",
+      "name": "Jetson AGX Thor T5000"
+    },
+    {
+      "id": "nvidia-jetson-agx-xavier-32gb",
+      "name": "Jetson AGX Xavier 32GB"
+    },
+    {
+      "id": "nvidia-jetson-nano",
+      "name": "Jetson Nano"
+    },
+    {
+      "id": "nvidia-jetson-orin-nx-16gb",
+      "name": "Jetson Orin NX 16GB"
+    },
+    {
+      "id": "nvidia-jetson-orin-nano-8gb",
+      "name": "Jetson Orin Nano 8GB"
+    },
+    {
+      "id": "nvidia-jetson-orin-nano-super-developer-kit",
+      "name": "Jetson Orin Nano Super Developer Kit"
+    },
+    {
+      "id": "nvidia-jetson-t4000",
+      "name": "Jetson T4000"
+    },
+    {
+      "id": "nvidia-jetson-tx2",
+      "name": "Jetson TX2"
+    },
+    {
+      "id": "nvidia-jetson-xavier-nx-16gb",
+      "name": "Jetson Xavier NX 16GB"
+    },
+    {
+      "id": "neousys-nru-120s",
+      "name": "NRU-120S"
+    },
+    {
+      "id": "seeed-studio-recomputer-industrial-j2012",
+      "name": "reComputer Industrial J2012"
+    },
+    {
+      "id": "vecow-eac-2100",
+      "name": "EAC-2100"
+    }
+  ],
+  "rows": [
+    {
+      "field": "ai_tops",
+      "label": "AI performance (TOPS)",
+      "cells": [
+        [],
+        [
+          {
+            "product_id": "aetina-aib-mn33-s1",
+            "attribute_id": "ai_tops",
+            "mode": "Base",
+            "value": "70 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-C8E2375D57",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet",
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "aetina-aib-mn33-s1",
+            "attribute_id": "ai_tops",
+            "mode": "Super",
+            "value": "117 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-16D054A12F",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet",
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-igx-orin-700",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "1,705 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-22CE30C538",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet",
+              "summary mentions configuration-dependent hardware: IGX Orin MicroATX board kit with dGPU support | up to 125 W without dGPU"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-32gb",
+            "attribute_id": "ai_tops",
+            "mode": "Base",
+            "value": "200 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-A3A06B12D9",
+            "qualifiers": [
+              "basis: INT8; sparse"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-agx-orin-32gb",
+            "attribute_id": "ai_tops",
+            "mode": "Super",
+            "value": "241 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-F90E804A76",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "275 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-CAD4EFD6BC",
+            "qualifiers": [
+              "basis: INT8; sparse"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "248 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-AA56E6632C",
+            "qualifiers": [
+              "basis: INT8; sparsity not stated"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-thor-t5000",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "1,035 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-6ECE4A64BA",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-xavier-32gb",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "32 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-0552D062BF",
+            "qualifiers": [
+              "basis: INT8; sparsity not stated"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "ai_tops",
+            "mode": "Base",
+            "value": "100 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-AB03648BC6",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "ai_tops",
+            "mode": "Super",
+            "value": "157 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-D0A45101F8",
+            "qualifiers": [
+              "basis: INT8; sparsity not stated"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-8gb",
+            "attribute_id": "ai_tops",
+            "mode": "Base",
+            "value": "40 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-1C1E3DF37F",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nano-8gb",
+            "attribute_id": "ai_tops",
+            "mode": "Super",
+            "value": "67 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-CBD70C9DB9",
+            "qualifiers": [
+              "basis: INT8; sparsity not stated"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+            "attribute_id": "ai_tops",
+            "mode": "Base",
+            "value": "40 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-E01B8D0BBD",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+            "attribute_id": "ai_tops",
+            "mode": "Super",
+            "value": "67 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-0EEB80F505",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-t4000",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "600 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-5C6CE2A04E",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-xavier-nx-16gb",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "21 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-9170866451",
+            "qualifiers": [
+              "basis: INT8; sparsity not stated"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "neousys-nru-120s",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "22 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-5D5DEB6819",
+            "qualifiers": [
+              "basis: INT8; dense",
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "21 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-ECD9B4F351",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet",
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "21 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-CCF9B1E342",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet",
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "ai_tops_basis",
+      "label": "AI performance basis",
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-32gb",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Base",
+            "value": "INT8; sparse",
+            "unit": null,
+            "evidence_id": "EV-DE4A051E72",
+            "qualifiers": [
+              "applies to: base"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Default",
+            "value": "INT8; sparse",
+            "unit": null,
+            "evidence_id": "EV-D2780DE112",
+            "qualifiers": [
+              "matched summary figure '275 INT8 TOPS (sparse)' to table value 275 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Default",
+            "value": "INT8; sparsity not stated",
+            "unit": null,
+            "evidence_id": "EV-62979FDA44",
+            "qualifiers": [
+              "matched summary figure '248 INT8 TOPS' to table value 248 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-xavier-32gb",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Default",
+            "value": "INT8; sparsity not stated",
+            "unit": null,
+            "evidence_id": "EV-862C976B1E",
+            "qualifiers": [
+              "matched summary figure '32 INT8 TOPS' to table value 32 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Super",
+            "value": "INT8; sparsity not stated",
+            "unit": null,
+            "evidence_id": "EV-C5D864CBE4",
+            "qualifiers": [
+              "matched summary figure '157 INT8 TOPS (Super mode)' to table value 157 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-8gb",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Super",
+            "value": "INT8; sparsity not stated",
+            "unit": null,
+            "evidence_id": "EV-BB581656AA",
+            "qualifiers": [
+              "matched summary figure '67 INT8 TOPS (Super mode)' to table value 67 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-xavier-nx-16gb",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Default",
+            "value": "INT8; sparsity not stated",
+            "unit": null,
+            "evidence_id": "EV-1D370AFA8C",
+            "qualifiers": [
+              "matched summary figure '21 INT8 TOPS' to table value 21 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [
+          {
+            "product_id": "neousys-nru-120s",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Default",
+            "value": "INT8; dense",
+            "unit": null,
+            "evidence_id": "EV-91AE9499CA",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "field": "fp4_tflops",
+      "label": "FP4 AI performance (TFLOPS)",
+      "cells": [
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-igx-t5000",
+            "attribute_id": "fp4_tflops",
+            "mode": "Default",
+            "value": "2,070 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-67F1D28928",
+            "qualifiers": [
+              "sparse (per summary: '2070 FP4 TFLOPS (sparse)')"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-igx-thor-developer-kit-mini",
+            "attribute_id": "fp4_tflops",
+            "mode": "Default",
+            "value": "2,070 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-3E5C1FC370",
+            "qualifiers": [
+              "sparse (per summary: '2070 FP4 TFLOPS (sparse)')"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-thor-t5000",
+            "attribute_id": "fp4_tflops",
+            "mode": "Default",
+            "value": "2,070 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-2AF254A412",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-t4000",
+            "attribute_id": "fp4_tflops",
+            "mode": "Default",
+            "value": "1,200 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-54417C215E",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "field": "fp16_perf_summary",
+      "label": "FP16 from summary (TFLOPS)",
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-nano",
+            "attribute_id": "fp16_perf_summary",
+            "mode": "Default",
+            "value": "0.472 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-7B44970FB8",
+            "qualifiers": [
+              "stated in summary prose only; not in spec table",
+              "converted from GFLOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-tx2",
+            "attribute_id": "fp16_perf_summary",
+            "mode": "Default",
+            "value": "1.33 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-98A9AE7337",
+            "qualifiers": [
+              "stated in summary prose only; not in spec table"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "field": "fp32_tflops",
+      "label": "FP32 performance (TFLOPS)",
+      "cells": [
+        [
+          {
+            "product_id": "ai-blox-blox-mx1010-1",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "0.236 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-A8ECF0B8CF",
+            "qualifiers": [
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "aetina-aib-mn33-s1",
+            "attribute_id": "fp32_tflops",
+            "mode": "Base",
+            "value": "1.56 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-1F875AA587",
+            "qualifiers": [
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "aetina-aib-mn33-s1",
+            "attribute_id": "fp32_tflops",
+            "mode": "Super",
+            "value": "2.4 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-BCBB4DEFD7",
+            "qualifiers": [
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-32gb",
+            "attribute_id": "fp32_tflops",
+            "mode": "Base",
+            "value": "3.8 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-7DF6945C10",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "5.3 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-512F231DC4",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "4.8 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-7F69BEF819",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-thor-t5000",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "8.064 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-507D67A13A",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-xavier-32gb",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "1.41 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-144318DAF7",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-nano",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "0.236 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-7713ACEF86",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "fp32_tflops",
+            "mode": "Base",
+            "value": "1.88 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-D4BD8FD686",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "fp32_tflops",
+            "mode": "Super",
+            "value": "2.4 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-1D414312ED",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-8gb",
+            "attribute_id": "fp32_tflops",
+            "mode": "Super",
+            "value": "2.1 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-9DD2321B99",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+            "attribute_id": "fp32_tflops",
+            "mode": "Super",
+            "value": "2.1 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-295349CD46",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-t4000",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "4.7 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-48EC5CCFDD",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-tx2",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "0.666 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-8E846F7E18",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-xavier-nx-16gb",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "0.845 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-23133F7DB2",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "neousys-nru-120s",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "1.41 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-D63F4012BF",
+            "qualifiers": [
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "0.845 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-16D6F33A35",
+            "qualifiers": [
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "0.845 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-5AE6933706",
+            "qualifiers": [
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    }
+  ],
+  "decision_record": null,
+  "snapshot": "6fe87b10b3f0d08014682c1fc621aa95e65b362a7680e8f2ba1fed3a6c87c15a",
+  "grounding_check": {
+    "passed": true,
+    "citations": 53,
+    "scope": "Structured product, field, mode, unit and value references"
+  }
+}

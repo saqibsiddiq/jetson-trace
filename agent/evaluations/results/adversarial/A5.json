@@ -1,0 +1,869 @@
+{
+  "id": "A5",
+  "type": "Ambiguous request",
+  "persona": "Website visitor",
+  "business_problem": "Clarify before recommending",
+  "question": "What's the best Jetson for robotics?",
+  "run_utc": "2026-12-21T18:34:05.248442+00:00",
+  "answer": "17 products in the catalog matching Jetson · 5 integrated systems, 11 modules, 1 developer kit.",
+  "notes": [
+    "For a robot, start with the power budget and how you’ll connect sensors. A developer kit is a good place to prototype. A module lets you design your own carrier."
+  ],
+  "products": [
+    {
+      "id": "ai-blox-blox-mx1010-1",
+      "name": "Blox - MX1010-1"
+    },
+    {
+      "id": "aetina-aib-mn33-s1",
+      "name": "AIB-MN33-S1"
+    },
+    {
+      "id": "nvidia-jetson-agx-orin-32gb",
+      "name": "Jetson AGX Orin 32GB"
+    },
+    {
+      "id": "nvidia-jetson-agx-orin-64gb",
+      "name": "Jetson AGX Orin 64GB"
+    },
+    {
+      "id": "nvidia-jetson-agx-orin-industrial",
+      "name": "Jetson AGX Orin Industrial"
+    },
+    {
+      "id": "nvidia-jetson-agx-thor-t5000",
+      "name": "Jetson AGX Thor T5000"
+    },
+    {
+      "id": "nvidia-jetson-agx-xavier-32gb",
+      "name": "Jetson AGX Xavier 32GB"
+    },
+    {
+      "id": "nvidia-jetson-nano",
+      "name": "Jetson Nano"
+    },
+    {
+      "id": "nvidia-jetson-orin-nx-16gb",
+      "name": "Jetson Orin NX 16GB"
+    },
+    {
+      "id": "nvidia-jetson-orin-nano-8gb",
+      "name": "Jetson Orin Nano 8GB"
+    },
+    {
+      "id": "nvidia-jetson-orin-nano-super-developer-kit",
+      "name": "Jetson Orin Nano Super Developer Kit"
+    },
+    {
+      "id": "nvidia-jetson-t4000",
+      "name": "Jetson T4000"
+    },
+    {
+      "id": "nvidia-jetson-tx2",
+      "name": "Jetson TX2"
+    },
+    {
+      "id": "nvidia-jetson-xavier-nx-16gb",
+      "name": "Jetson Xavier NX 16GB"
+    },
+    {
+      "id": "neousys-nru-120s",
+      "name": "NRU-120S"
+    },
+    {
+      "id": "seeed-studio-recomputer-industrial-j2012",
+      "name": "reComputer Industrial J2012"
+    },
+    {
+      "id": "vecow-eac-2100",
+      "name": "EAC-2100"
+    }
+  ],
+  "rows": [
+    {
+      "field": "product_category",
+      "label": "Product category",
+      "cells": [
+        [
+          {
+            "product_id": "ai-blox-blox-mx1010-1",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Integrated System",
+            "unit": null,
+            "evidence_id": "EV-BF78F3DBB3",
+            "qualifiers": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "method": "rule_inference"
+          }
+        ],
+        [
+          {
+            "product_id": "aetina-aib-mn33-s1",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Integrated System",
+            "unit": null,
+            "evidence_id": "EV-2115CB82DC",
+            "qualifiers": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "method": "rule_inference"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-32gb",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-CF1CEFE6F6",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-3CAD5F060C",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-0CFD3B335A",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-thor-t5000",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-E2BDE30E7C",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-xavier-32gb",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-7108DCCC33",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-nano",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-CD66ECF9F6",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-E1CB7E9E6B",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-8gb",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-4A0645CC4C",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Developer Kit",
+            "unit": null,
+            "evidence_id": "EV-1B192EB463",
+            "qualifiers": [
+              "source Device Type: Developer Kit"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-t4000",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-F3D6B006D4",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-tx2",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-A28F655ABB",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-xavier-nx-16gb",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Module",
+            "unit": null,
+            "evidence_id": "EV-6BCD6DAF99",
+            "qualifiers": [
+              "source Device Type: System-on-Module"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "neousys-nru-120s",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Integrated System",
+            "unit": null,
+            "evidence_id": "EV-9F360FE73E",
+            "qualifiers": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "method": "rule_inference"
+          }
+        ],
+        [
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Integrated System",
+            "unit": null,
+            "evidence_id": "EV-AA316C0C3A",
+            "qualifiers": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "method": "rule_inference"
+          }
+        ],
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Integrated System",
+            "unit": null,
+            "evidence_id": "EV-1592DFED77",
+            "qualifiers": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "method": "rule_inference"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "memory_gb",
+      "label": "Memory (GB)",
+      "cells": [
+        [],
+        [
+          {
+            "product_id": "aetina-aib-mn33-s1",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "8 GB",
+            "unit": "GB",
+            "evidence_id": "EV-8884159C89",
+            "qualifiers": [
+              "system memory as listed by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-32gb",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "32 GB",
+            "unit": "GB",
+            "evidence_id": "EV-D99E15D16F",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "64 GB",
+            "unit": "GB",
+            "evidence_id": "EV-F68C180F2D",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "64 GB",
+            "unit": "GB",
+            "evidence_id": "EV-4BE3A8B612",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-thor-t5000",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "128 GB",
+            "unit": "GB",
+            "evidence_id": "EV-9A76B498FE",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-xavier-32gb",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "32 GB",
+            "unit": "GB",
+            "evidence_id": "EV-BF046ADEE9",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-nano",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "4 GB",
+            "unit": "GB",
+            "evidence_id": "EV-DA2FE419D4",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "16 GB",
+            "unit": "GB",
+            "evidence_id": "EV-BF731C1163",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-8gb",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "8 GB",
+            "unit": "GB",
+            "evidence_id": "EV-F1B7D0DD22",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "8 GB",
+            "unit": "GB",
+            "evidence_id": "EV-3686599505",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-t4000",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "64 GB",
+            "unit": "GB",
+            "evidence_id": "EV-F47B74A625",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-tx2",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "8 GB",
+            "unit": "GB",
+            "evidence_id": "EV-2068D41FAF",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-xavier-nx-16gb",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "16 GB",
+            "unit": "GB",
+            "evidence_id": "EV-FC1724C061",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "neousys-nru-120s",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "32 GB",
+            "unit": "GB",
+            "evidence_id": "EV-7A03C089A5",
+            "qualifiers": [
+              "system memory as listed by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "16 GB",
+            "unit": "GB",
+            "evidence_id": "EV-AAB9FA5292",
+            "qualifiers": [
+              "system memory as listed by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "8 GB",
+            "unit": "GB",
+            "evidence_id": "EV-62198D05BC",
+            "qualifiers": [
+              "system memory as listed by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "module_power_max_w",
+      "label": "Module power envelope max (W)",
+      "cells": [
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-32gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Base",
+            "value": "40 W",
+            "unit": "W",
+            "evidence_id": "EV-BD88FDCEB0",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-agx-orin-32gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Super",
+            "value": "60 W",
+            "unit": "W",
+            "evidence_id": "EV-D6DCBA72A8",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "60 W",
+            "unit": "W",
+            "evidence_id": "EV-0BF64281EA",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "75 W",
+            "unit": "W",
+            "evidence_id": "EV-8574AD74C4",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-thor-t5000",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "130 W",
+            "unit": "W",
+            "evidence_id": "EV-1E366E4B45",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-xavier-32gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "30 W",
+            "unit": "W",
+            "evidence_id": "EV-143E837D2F",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-nano",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "10 W",
+            "unit": "W",
+            "evidence_id": "EV-A1284DB6B6",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Base",
+            "value": "25 W",
+            "unit": "W",
+            "evidence_id": "EV-ABEC6177D2",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Super",
+            "value": "40 W",
+            "unit": "W",
+            "evidence_id": "EV-C9FA7670C0",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-8gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Base",
+            "value": "15 W",
+            "unit": "W",
+            "evidence_id": "EV-77D8460B1C",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nano-8gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Super",
+            "value": "25 W",
+            "unit": "W",
+            "evidence_id": "EV-B288648E76",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+            "attribute_id": "module_power_max_w",
+            "mode": "Base",
+            "value": "15 W",
+            "unit": "W",
+            "evidence_id": "EV-ED5B1B9144",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+            "attribute_id": "module_power_max_w",
+            "mode": "Super",
+            "value": "25 W",
+            "unit": "W",
+            "evidence_id": "EV-595D16D766",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-t4000",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "70 W",
+            "unit": "W",
+            "evidence_id": "EV-C06F91BA72",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-tx2",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "15 W",
+            "unit": "W",
+            "evidence_id": "EV-D406E42A58",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-xavier-nx-16gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "20 W",
+            "unit": "W",
+            "evidence_id": "EV-CF7779CCB0",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "field": "system_max_power_w",
+      "label": "System max power consumption (W)",
+      "cells": [
+        [],
+        [
+          {
+            "product_id": "aetina-aib-mn33-s1",
+            "attribute_id": "system_max_power_w",
+            "mode": "Default",
+            "value": "78 W",
+            "unit": "W",
+            "evidence_id": "EV-FB9BF5B3E1",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "neousys-nru-120s",
+            "attribute_id": "system_max_power_w",
+            "mode": "Default",
+            "value": "30 W",
+            "unit": "W",
+            "evidence_id": "EV-7C9472873E",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "field": "lifecycle_status",
+      "label": "Lifecycle status",
+      "cells": [
+        [],
+        [
+          {
+            "product_id": "aetina-aib-mn33-s1",
+            "attribute_id": "lifecycle_status",
+            "mode": "Default",
+            "value": "Active",
+            "unit": null,
+            "evidence_id": "EV-10554F0116",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "product_id": "nvidia-jetson-tx2",
+            "attribute_id": "lifecycle_status",
+            "mode": "Default",
+            "value": "EOL",
+            "unit": null,
+            "evidence_id": "EV-7454A2F3EA",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [],
+        [
+          {
+            "product_id": "neousys-nru-120s",
+            "attribute_id": "lifecycle_status",
+            "mode": "Default",
+            "value": "EOL",
+            "unit": null,
+            "evidence_id": "EV-FC7885D98F",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "lifecycle_status",
+            "mode": "Default",
+            "value": "EOL",
+            "unit": null,
+            "evidence_id": "EV-0D23B2044A",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "lifecycle_status",
+            "mode": "Default",
+            "value": "Active",
+            "unit": null,
+            "evidence_id": "EV-F761BAF380",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    }
+  ],
+  "decision_record": null,
+  "plan": {
+    "action": "explore",
+    "goal": "robotics",
+    "category": "",
+    "family": "Jetson"
+  },
+  "snapshot": "6fe87b10b3f0d08014682c1fc621aa95e65b362a7680e8f2ba1fed3a6c87c15a",
+  "grounding_check": {
+    "passed": true,
+    "citations": 56,
+    "scope": "Structured product, field, mode, unit and value references"
+  },
+  "provider": "claude",
+  "model": "claude-sonnet-5-5",
+  "seconds": 2.6
+}

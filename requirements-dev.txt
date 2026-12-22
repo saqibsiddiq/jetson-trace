@@ -1,0 +1,4 @@
+-r requirements.txt
+Markdown>=3.6,<4
+playwright>=1.49,<2
+ruff>=0.9

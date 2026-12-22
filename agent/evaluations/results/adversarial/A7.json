@@ -1,0 +1,1796 @@
+{
+  "id": "A7",
+  "type": "Module vs system power",
+  "persona": "Integrator",
+  "business_problem": "Module envelope is not system draw",
+  "question": "Which integrated systems draw at most 25 W?",
+  "run_utc": "2026-12-21T18:06:21Z",
+  "plan": {
+    "action": "evaluate",
+    "requirements": [
+      {
+        "kind": "category",
+        "value": [
+          "Integrated System"
+        ]
+      },
+      {
+        "kind": "power_max_w",
+        "value": 25
+      }
+    ]
+  },
+  "model": "claude-sonnet-5-5",
+  "provider": "claude",
+  "seconds": 2.7,
+  "answer": "No verified match. The remaining candidates lack evidence for key requirements.",
+  "notes": [],
+  "products": [],
+  "rows": [],
+  "decision_record": {
+    "requirements": [
+      "Category: Integrated System",
+      "Power ≤ 25 W"
+    ],
+    "criteria": [
+      {
+        "kind": "category",
+        "value": [
+          "Integrated System"
+        ],
+        "label": "Category: Integrated System"
+      },
+      {
+        "kind": "power_max_w",
+        "value": 25,
+        "label": "Power ≤ 25 W"
+      }
+    ],
+    "summary": {
+      "evaluated": 20,
+      "verified": 0,
+      "confirm": 3,
+      "excluded": 17
+    },
+    "records": [
+      {
+        "product_id": "ai-blox-blox-mx1010-1",
+        "name": "Blox - MX1010-1",
+        "category": "Integrated System",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Potential match — confirm",
+        "fail_count": 0,
+        "unknown_count": 1,
+        "results": [
+          {
+            "result": "PASS",
+            "value": "Integrated System",
+            "evidence": [
+              {
+                "evidence_id": "EV-BF78F3DBB3",
+                "product_id": "ai-blox-blox-mx1010-1",
+                "attribute_id": "product_category",
+                "support": [
+                  "EV-D2715DD078",
+                  "EV-48C8A62500",
+                  "EV-890541AFBB",
+                  "EV-4A3929134D"
+                ],
+                "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+                "page": 1,
+                "original": "(classification rule): 12–24 V",
+                "method": "rule_inference",
+                "review_status": "needs_review",
+                "qualifiers": [
+                  "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+                ],
+                "value": "Integrated System",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "UNKNOWN",
+            "value": null,
+            "evidence": [
+              {
+                "evidence_id": "EV-D2715DD078",
+                "product_id": "ai-blox-blox-mx1010-1",
+                "attribute_id": "input_voltage_min_v",
+                "support": [],
+                "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+                "page": 1,
+                "original": "Power Input: 12–24 V",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "12 V",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-98898F0B45",
+                "product_id": "ai-blox-blox-mx1010-1",
+                "attribute_id": "input_voltage_max_v",
+                "support": [],
+                "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+                "page": 1,
+                "original": "Power Input: 12–24 V",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "24 V",
+                "mode": "Default"
+              }
+            ],
+            "note": "System power consumption not stated in the datasheet (only the DC input range 12–24 V is given).",
+            "caveats": [],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "confirm_before_ordering": [
+          "Power ≤ 25 W: System power consumption not stated in the datasheet (only the DC input range 12–24 V is given).",
+          "The system category is inferred. Confirm enclosure and integration requirements.",
+          "Memory (RAM) is not stated in the datasheet.",
+          "Installed module is stated only as family 'Jetson Nano' — the exact module variant is not stated.",
+          "Data-quality flag (duplicate_text): Shock and vibration ratings are identical ('EN 60068-2-6/EN 60068-2-27') — possibly a copy error in the source; kept verbatim."
+        ],
+        "context_refs": [
+          {
+            "product_id": "ai-blox-blox-mx1010-1",
+            "attribute_id": "module_family",
+            "mode": "Default",
+            "value": "Jetson Nano",
+            "unit": null,
+            "evidence_id": "EV-4A3929134D",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "ai-blox-blox-mx1010-1",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Integrated System",
+            "unit": null,
+            "evidence_id": "EV-BF78F3DBB3",
+            "qualifiers": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "method": "rule_inference"
+          }
+        ]
+      },
+      {
+        "product_id": "vecow-eac-2100",
+        "name": "EAC-2100",
+        "category": "Integrated System",
+        "lifecycle": "Active",
+        "evaluated_mode": "Default",
+        "overall": "Potential match — confirm",
+        "fail_count": 0,
+        "unknown_count": 1,
+        "results": [
+          {
+            "result": "PASS",
+            "value": "Integrated System",
+            "evidence": [
+              {
+                "evidence_id": "EV-1592DFED77",
+                "product_id": "vecow-eac-2100",
+                "attribute_id": "product_category",
+                "support": [
+                  "EV-261C03C7F8",
+                  "EV-99ACB416E7",
+                  "EV-229CA4BA6F",
+                  "EV-DD75131B3D"
+                ],
+                "file": "Vecow_EAC_2100_datasheet.pdf",
+                "page": 1,
+                "original": "(classification rule): 9–50 V",
+                "method": "rule_inference",
+                "review_status": "needs_review",
+                "qualifiers": [
+                  "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+                ],
+                "value": "Integrated System",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "UNKNOWN",
+            "value": null,
+            "evidence": [
+              {
+                "evidence_id": "EV-261C03C7F8",
+                "product_id": "vecow-eac-2100",
+                "attribute_id": "input_voltage_min_v",
+                "support": [],
+                "file": "Vecow_EAC_2100_datasheet.pdf",
+                "page": 1,
+                "original": "Power Input: 9–50 V",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "9 V",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-0691A8C04B",
+                "product_id": "vecow-eac-2100",
+                "attribute_id": "input_voltage_max_v",
+                "support": [],
+                "file": "Vecow_EAC_2100_datasheet.pdf",
+                "page": 1,
+                "original": "Power Input: 9–50 V",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "50 V",
+                "mode": "Default"
+              }
+            ],
+            "note": "System power consumption not stated in the datasheet (only the DC input range 9–50 V is given).",
+            "caveats": [],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "confirm_before_ordering": [
+          "Power ≤ 25 W: System power consumption not stated in the datasheet (only the DC input range 9–50 V is given).",
+          "The system category is inferred. Confirm enclosure and integration requirements.",
+          "Memory is 8 GB — confirm it fits the model and number of streams.",
+          "Installed module is stated only as family 'Jetson Xavier NX' — the exact module variant is not stated.",
+          "AI performance 21 TOPS has no stated precision/sparsity basis — benchmark the actual model rather than sizing on TOPS."
+        ],
+        "context_refs": [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "8 GB",
+            "unit": "GB",
+            "evidence_id": "EV-62198D05BC",
+            "qualifiers": [
+              "system memory as listed by the system vendor"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "21 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-CCF9B1E342",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet",
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "module_family",
+            "mode": "Default",
+            "value": "Jetson Xavier NX",
+            "unit": null,
+            "evidence_id": "EV-DD75131B3D",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Integrated System",
+            "unit": null,
+            "evidence_id": "EV-1592DFED77",
+            "qualifiers": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "method": "rule_inference"
+          }
+        ]
+      },
+      {
+        "product_id": "seeed-studio-recomputer-industrial-j2012",
+        "name": "reComputer Industrial J2012",
+        "category": "Integrated System",
+        "lifecycle": "EOL",
+        "evaluated_mode": "Default",
+        "overall": "Potential match — confirm",
+        "fail_count": 0,
+        "unknown_count": 1,
+        "results": [
+          {
+            "result": "PASS",
+            "value": "Integrated System",
+            "evidence": [
+              {
+                "evidence_id": "EV-AA316C0C3A",
+                "product_id": "seeed-studio-recomputer-industrial-j2012",
+                "attribute_id": "product_category",
+                "support": [
+                  "EV-75EE009EFC",
+                  "EV-5978498D17",
+                  "EV-F5E23BD009",
+                  "EV-00F9DC055A",
+                  "EV-063A7424A8"
+                ],
+                "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+                "page": 1,
+                "original": "(classification rule): 12–24 V",
+                "method": "rule_inference",
+                "review_status": "needs_review",
+                "qualifiers": [
+                  "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+                ],
+                "value": "Integrated System",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "UNKNOWN",
+            "value": null,
+            "evidence": [
+              {
+                "evidence_id": "EV-75EE009EFC",
+                "product_id": "seeed-studio-recomputer-industrial-j2012",
+                "attribute_id": "input_voltage_min_v",
+                "support": [],
+                "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+                "page": 1,
+                "original": "Power Input: 12–24 V",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "12 V",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-4FE2E9E8BE",
+                "product_id": "seeed-studio-recomputer-industrial-j2012",
+                "attribute_id": "input_voltage_max_v",
+                "support": [],
+                "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+                "page": 1,
+                "original": "Power Input: 12–24 V",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "24 V",
+                "mode": "Default"
+              }
+            ],
+            "note": "System power consumption not stated in the datasheet (only the DC input range 12–24 V is given). The installed module's own power envelope is NOT the system's consumption..",
+            "caveats": [],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "confirm_before_ordering": [
+          "Power ≤ 25 W: System power consumption not stated in the datasheet (only the DC input range 12–24 V is given). The installed module's own power envelope is NOT the system's consumption..",
+          "The system category is inferred. Confirm enclosure and integration requirements.",
+          "Memory is 16 GB — confirm it fits the model and number of streams.",
+          "AI performance 21 TOPS has no stated precision/sparsity basis — benchmark the actual model rather than sizing on TOPS.",
+          "Data-quality flag (optional_vs_standard): Spec table lists PoE as present ('Yes') but the summary says '2x RJ45 (PoE opt)'. Treat as optional/configuration-dependent until confirmed.",
+          "Data-quality flag (thermal_condition): Cooling is 'Fanless' but the operating range condition is 'Requires airflow'. A sealed, no-airflow enclosure is not covered by the stated range."
+        ],
+        "context_refs": [
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "16 GB",
+            "unit": "GB",
+            "evidence_id": "EV-AAB9FA5292",
+            "qualifiers": [
+              "system memory as listed by the system vendor"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "21 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-ECD9B4F351",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet",
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "module_family",
+            "mode": "Default",
+            "value": "Jetson Xavier NX",
+            "unit": null,
+            "evidence_id": "EV-00F9DC055A",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "installed_module",
+            "mode": "Default",
+            "value": "Jetson Xavier NX 16GB",
+            "unit": null,
+            "evidence_id": "EV-063A7424A8",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "seeed-studio-recomputer-industrial-j2012",
+            "attribute_id": "product_category",
+            "mode": "Default",
+            "value": "Integrated System",
+            "unit": null,
+            "evidence_id": "EV-AA316C0C3A",
+            "qualifiers": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "method": "rule_inference"
+          }
+        ]
+      },
+      {
+        "product_id": "aetina-aib-mn33-s1",
+        "name": "AIB-MN33-S1",
+        "category": "Integrated System",
+        "lifecycle": "Active",
+        "evaluated_mode": "Base",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "PASS",
+            "value": "Integrated System",
+            "evidence": [
+              {
+                "evidence_id": "EV-2115CB82DC",
+                "product_id": "aetina-aib-mn33-s1",
+                "attribute_id": "product_category",
+                "support": [
+                  "EV-1EB84AC4B7",
+                  "EV-C39ACFDE9C",
+                  "EV-922B67A2B9",
+                  "EV-9AE0830967",
+                  "EV-E70D8C97FA"
+                ],
+                "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+                "page": 1,
+                "original": "(classification rule): 12–24 V",
+                "method": "rule_inference",
+                "review_status": "needs_review",
+                "qualifiers": [
+                  "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+                ],
+                "value": "Integrated System",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "FAIL",
+            "value": "78 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-FB9BF5B3E1",
+                "product_id": "aetina-aib-mn33-s1",
+                "attribute_id": "system_max_power_w",
+                "support": [],
+                "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+                "page": 1,
+                "original": "Max Power Consumption: 78 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "78 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "system maximum power consumption"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-nano",
+        "name": "Jetson Nano",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-CD66ECF9F6",
+                "product_id": "nvidia-jetson-nano",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "PASS",
+            "value": "5–10 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-4A5E64DC2D",
+                "product_id": "nvidia-jetson-nano",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 5–10 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "5 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-A1284DB6B6",
+                "product_id": "nvidia-jetson-nano",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 5–10 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "10 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-orin-nx-16gb",
+        "name": "Jetson Orin NX 16GB",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Base",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-E1CB7E9E6B",
+                "product_id": "nvidia-jetson-orin-nx-16gb",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "PASS",
+            "value": "10–25 W (Base mode)",
+            "evidence": [
+              {
+                "evidence_id": "EV-634F159431",
+                "product_id": "nvidia-jetson-orin-nx-16gb",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 10–25 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "10 W",
+                "mode": "Base"
+              },
+              {
+                "evidence_id": "EV-ABEC6177D2",
+                "product_id": "nvidia-jetson-orin-nx-16gb",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 10–25 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "25 W",
+                "mode": "Base"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-orin-nano-8gb",
+        "name": "Jetson Orin Nano 8GB",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Base",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-4A0645CC4C",
+                "product_id": "nvidia-jetson-orin-nano-8gb",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "PASS",
+            "value": "7–15 W (Base mode)",
+            "evidence": [
+              {
+                "evidence_id": "EV-300159D4D7",
+                "product_id": "nvidia-jetson-orin-nano-8gb",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 7–15 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "7 W",
+                "mode": "Base"
+              },
+              {
+                "evidence_id": "EV-77D8460B1C",
+                "product_id": "nvidia-jetson-orin-nano-8gb",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 7–15 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "15 W",
+                "mode": "Base"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+        "name": "Jetson Orin Nano Super Developer Kit",
+        "category": "Developer Kit",
+        "lifecycle": null,
+        "evaluated_mode": "Base",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Developer Kit",
+            "evidence": [
+              {
+                "evidence_id": "EV-1B192EB463",
+                "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: Developer Kit",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: Developer Kit"
+                ],
+                "value": "Developer Kit",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "PASS",
+            "value": "7–15 W (Base mode)",
+            "evidence": [
+              {
+                "evidence_id": "EV-2E7093217A",
+                "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 7–15 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "7 W",
+                "mode": "Base"
+              },
+              {
+                "evidence_id": "EV-ED5B1B9144",
+                "product_id": "nvidia-jetson-orin-nano-super-developer-kit",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 7–15 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "15 W",
+                "mode": "Base"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-tx2",
+        "name": "Jetson TX2",
+        "category": "Module",
+        "lifecycle": "EOL",
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-A28F655ABB",
+                "product_id": "nvidia-jetson-tx2",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "PASS",
+            "value": "7.5–15 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-367811CAF5",
+                "product_id": "nvidia-jetson-tx2",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 7.5–15 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "7.5 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-D406E42A58",
+                "product_id": "nvidia-jetson-tx2",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 7.5–15 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "15 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-xavier-nx-16gb",
+        "name": "Jetson Xavier NX 16GB",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-6BCD6DAF99",
+                "product_id": "nvidia-jetson-xavier-nx-16gb",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "PASS",
+            "value": "10–20 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-E61DB123CE",
+                "product_id": "nvidia-jetson-xavier-nx-16gb",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 10–20 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "10 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-CF7779CCB0",
+                "product_id": "nvidia-jetson-xavier-nx-16gb",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 10–20 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "20 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "neousys-nru-120s",
+        "name": "NRU-120S",
+        "category": "Integrated System",
+        "lifecycle": "EOL",
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "PASS",
+            "value": "Integrated System",
+            "evidence": [
+              {
+                "evidence_id": "EV-9F360FE73E",
+                "product_id": "neousys-nru-120s",
+                "attribute_id": "product_category",
+                "support": [
+                  "EV-BDD1E181FD",
+                  "EV-33EE13C7B7",
+                  "EV-6087ACF991",
+                  "EV-71D92F1FA9",
+                  "EV-CD1C524B9D"
+                ],
+                "file": "Neousys_NRU_120S_datasheet.pdf",
+                "page": 1,
+                "original": "(classification rule): 8–35 V",
+                "method": "rule_inference",
+                "review_status": "needs_review",
+                "qualifiers": [
+                  "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+                ],
+                "value": "Integrated System",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "inferred from DC input, external I/O and compute module. Confirm enclosure and integration."
+            ],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "FAIL",
+            "value": "30 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-7C9472873E",
+                "product_id": "neousys-nru-120s",
+                "attribute_id": "system_max_power_w",
+                "support": [],
+                "file": "Neousys_NRU_120S_datasheet.pdf",
+                "page": 1,
+                "original": "Max Power Consumption: 30 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "30 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "system maximum power consumption"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-igx-orin-700",
+        "name": "IGX Orin 700",
+        "category": "Board Kit",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 1,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Board Kit",
+            "evidence": [
+              {
+                "evidence_id": "EV-5826E89582",
+                "product_id": "nvidia-igx-orin-700",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: Board Kit",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: Board Kit"
+                ],
+                "value": "Board Kit",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "UNKNOWN",
+            "value": null,
+            "evidence": [],
+            "note": "No structured value for Power envelope. Check the source or confirm with the supplier.",
+            "caveats": [],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-agx-orin-32gb",
+        "name": "Jetson AGX Orin 32GB",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Base",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 1,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-CF1CEFE6F6",
+                "product_id": "nvidia-jetson-agx-orin-32gb",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "UNKNOWN",
+            "value": "15–40 W (Base mode)",
+            "evidence": [
+              {
+                "evidence_id": "EV-7C8097AB83",
+                "product_id": "nvidia-jetson-agx-orin-32gb",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 15–40 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "15 W",
+                "mode": "Base"
+              },
+              {
+                "evidence_id": "EV-BD88FDCEB0",
+                "product_id": "nvidia-jetson-agx-orin-32gb",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 15–40 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "40 W",
+                "mode": "Base"
+              }
+            ],
+            "note": "Fits 25 W only in a capped power mode; the datasheet does not state performance at that cap.",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-agx-orin-64gb",
+        "name": "Jetson AGX Orin 64GB",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 1,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-3CAD5F060C",
+                "product_id": "nvidia-jetson-agx-orin-64gb",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "UNKNOWN",
+            "value": "15–60 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-AE508F0712",
+                "product_id": "nvidia-jetson-agx-orin-64gb",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 15–60 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "15 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-0BF64281EA",
+                "product_id": "nvidia-jetson-agx-orin-64gb",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 15–60 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "60 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "Fits 25 W only in a capped power mode; the datasheet does not state performance at that cap.",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-agx-orin-industrial",
+        "name": "Jetson AGX Orin Industrial",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 1,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-0CFD3B335A",
+                "product_id": "nvidia-jetson-agx-orin-industrial",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "UNKNOWN",
+            "value": "15–75 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-00C34EF4C7",
+                "product_id": "nvidia-jetson-agx-orin-industrial",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 15–75 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "15 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-8574AD74C4",
+                "product_id": "nvidia-jetson-agx-orin-industrial",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 15–75 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "75 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "Fits 25 W only in a capped power mode; the datasheet does not state performance at that cap.",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-agx-xavier-32gb",
+        "name": "Jetson AGX Xavier 32GB",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 1,
+        "unknown_count": 1,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-7108DCCC33",
+                "product_id": "nvidia-jetson-agx-xavier-32gb",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "UNKNOWN",
+            "value": "10–30 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-B29B44024B",
+                "product_id": "nvidia-jetson-agx-xavier-32gb",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 10–30 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "10 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-143E837D2F",
+                "product_id": "nvidia-jetson-agx-xavier-32gb",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 10–30 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "30 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "Fits 25 W only in a capped power mode; the datasheet does not state performance at that cap.",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-igx-t5000",
+        "name": "IGX T5000",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 2,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-1516C6534F",
+                "product_id": "nvidia-igx-t5000",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "FAIL",
+            "value": "40–130 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-D6DE0CB308",
+                "product_id": "nvidia-igx-t5000",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 40–130 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "40 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-750E79E98B",
+                "product_id": "nvidia-igx-t5000",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 40–130 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "130 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-igx-thor-developer-kit-mini",
+        "name": "IGX Thor Developer Kit Mini",
+        "category": "Developer Kit",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 2,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Developer Kit",
+            "evidence": [
+              {
+                "evidence_id": "EV-3CDA5CEDAB",
+                "product_id": "nvidia-igx-thor-developer-kit-mini",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: Developer Kit",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: Developer Kit"
+                ],
+                "value": "Developer Kit",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "FAIL",
+            "value": "40–130 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-B02196794D",
+                "product_id": "nvidia-igx-thor-developer-kit-mini",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 40–130 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "40 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-E25BB0F0CB",
+                "product_id": "nvidia-igx-thor-developer-kit-mini",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 40–130 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "130 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-agx-thor-t5000",
+        "name": "Jetson AGX Thor T5000",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 2,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-E2BDE30E7C",
+                "product_id": "nvidia-jetson-agx-thor-t5000",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "FAIL",
+            "value": "40–130 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-158F49F733",
+                "product_id": "nvidia-jetson-agx-thor-t5000",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 40–130 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "40 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-1E366E4B45",
+                "product_id": "nvidia-jetson-agx-thor-t5000",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 40–130 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "130 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      },
+      {
+        "product_id": "nvidia-jetson-t4000",
+        "name": "Jetson T4000",
+        "category": "Module",
+        "lifecycle": null,
+        "evaluated_mode": "Default",
+        "overall": "Excluded",
+        "fail_count": 2,
+        "unknown_count": 0,
+        "results": [
+          {
+            "result": "FAIL",
+            "value": "Module",
+            "evidence": [
+              {
+                "evidence_id": "EV-F3D6B006D4",
+                "product_id": "nvidia-jetson-t4000",
+                "attribute_id": "product_category",
+                "support": [],
+                "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+                "page": 1,
+                "original": "Device Type: System-on-Module",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [
+                  "source Device Type: System-on-Module"
+                ],
+                "value": "Module",
+                "mode": "Default"
+              }
+            ],
+            "note": "A bare module needs a carrier board and enclosure before deployment.",
+            "caveats": [],
+            "label": "Category: Integrated System",
+            "kind": "category"
+          },
+          {
+            "result": "FAIL",
+            "value": "40–70 W",
+            "evidence": [
+              {
+                "evidence_id": "EV-CF102A67AE",
+                "product_id": "nvidia-jetson-t4000",
+                "attribute_id": "module_power_min_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 40–70 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "40 W",
+                "mode": "Default"
+              },
+              {
+                "evidence_id": "EV-C06F91BA72",
+                "product_id": "nvidia-jetson-t4000",
+                "attribute_id": "module_power_max_w",
+                "support": [],
+                "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+                "page": 1,
+                "original": "Power Envelope: 40–70 W",
+                "method": "table_cell",
+                "review_status": "auto_extracted",
+                "qualifiers": [],
+                "value": "70 W",
+                "mode": "Default"
+              }
+            ],
+            "note": "",
+            "caveats": [
+              "module power envelope — excludes carrier board and peripherals"
+            ],
+            "label": "Power ≤ 25 W",
+            "kind": "power_max_w"
+          }
+        ],
+        "context_refs": []
+      }
+    ],
+    "most_limiting_requirements": {
+      "Category: Integrated System": 15,
+      "Power ≤ 25 W": 6
+    },
+    "nearest_alternatives_if_no_verified_match": [
+      {
+        "product_id": "aetina-aib-mn33-s1",
+        "name": "AIB-MN33-S1",
+        "fails_on": [
+          "Power ≤ 25 W"
+        ]
+      },
+      {
+        "product_id": "nvidia-jetson-nano",
+        "name": "Jetson Nano",
+        "fails_on": [
+          "Category: Integrated System"
+        ]
+      },
+      {
+        "product_id": "nvidia-jetson-orin-nx-16gb",
+        "name": "Jetson Orin NX 16GB",
+        "fails_on": [
+          "Category: Integrated System"
+        ]
+      }
+    ],
+    "rules": "Verified = every requirement PASSES in the same operating mode. UNKNOWN never counts as PASS. Requirements were not relaxed."
+  },
+  "snapshot": "6fe87b10b3f0d08014682c1fc621aa95e65b362a7680e8f2ba1fed3a6c87c15a",
+  "grounding_check": {
+    "passed": true,
+    "citations": 67,
+    "scope": "Structured product, field, mode, unit and value references"
+  }
+}

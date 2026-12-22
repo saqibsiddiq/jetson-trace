@@ -1,0 +1,173 @@
+{
+  "id": "Q5",
+  "type": "Trust test (evidence gap)",
+  "persona": "Same rail integrator, now asking about application performance",
+  "business_problem": "Application-level performance promises made without a benchmark become commercial and legal exposure.",
+  "question": "Can the Vecow EAC-2100 run a YOLOv8 object detector on all four 1080p GMSL cameras at 30 FPS each?",
+  "run_utc": "2026-12-21T18:06:01Z",
+  "plan": {
+    "action": "benchmark",
+    "products": [
+      "vecow-eac-2100"
+    ]
+  },
+  "model": "claude-sonnet-5-5",
+  "provider": "claude",
+  "seconds": 2.3,
+  "answer": "The supplied data cannot confirm that throughput. Camera count and peak compute alone cannot establish simultaneous frame rates.",
+  "notes": [
+    "Confirm camera modes and cable reach. Benchmark the requested model, resolution and precision with all streams active at the highest intended ambient temperature.",
+    "Applications Engineering should measure sustained per-stream FPS, latency, throttling and whole-system power on the proposed hardware.",
+    "No structured value for System max power consumption (W), AI performance basis."
+  ],
+  "products": [
+    {
+      "id": "vecow-eac-2100",
+      "name": "EAC-2100"
+    }
+  ],
+  "rows": [
+    {
+      "field": "gmsl_camera_inputs",
+      "label": "GMSL camera inputs",
+      "cells": [
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "gmsl_camera_inputs",
+            "mode": "Default",
+            "value": "4",
+            "unit": "inputs",
+            "evidence_id": "EV-9D84B21DD2",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "memory_gb",
+      "label": "Memory (GB)",
+      "cells": [
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "8 GB",
+            "unit": "GB",
+            "evidence_id": "EV-62198D05BC",
+            "qualifiers": [
+              "system memory as listed by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "ai_tops",
+      "label": "AI performance (TOPS)",
+      "cells": [
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "21 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-CCF9B1E342",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet",
+              "system-level figure as published by the system vendor"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "cooling",
+      "label": "Cooling",
+      "cells": [
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "cooling",
+            "mode": "Default",
+            "value": "Fanless",
+            "unit": null,
+            "evidence_id": "EV-2B6996469D",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "operating_temp_min_c",
+      "label": "Operating temp min (°C)",
+      "cells": [
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "operating_temp_min_c",
+            "mode": "Default",
+            "value": "-20 °C",
+            "unit": "°C",
+            "evidence_id": "EV-55E9776C23",
+            "qualifiers": [
+              "condition: Depends on power mode"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "operating_temp_max_c",
+      "label": "Operating temp max (°C)",
+      "cells": [
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "operating_temp_max_c",
+            "mode": "Default",
+            "value": "65 °C",
+            "unit": "°C",
+            "evidence_id": "EV-08BCBC13ED",
+            "qualifiers": [
+              "condition: Depends on power mode"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "operating_temp_condition",
+      "label": "Operating temp condition",
+      "cells": [
+        [
+          {
+            "product_id": "vecow-eac-2100",
+            "attribute_id": "operating_temp_condition",
+            "mode": "Default",
+            "value": "Depends on power mode",
+            "unit": null,
+            "evidence_id": "EV-919DBABA1A",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    }
+  ],
+  "decision_record": null,
+  "snapshot": "6fe87b10b3f0d08014682c1fc621aa95e65b362a7680e8f2ba1fed3a6c87c15a",
+  "grounding_check": {
+    "passed": true,
+    "citations": 7,
+    "scope": "Structured product, field, mode, unit and value references"
+  }
+}

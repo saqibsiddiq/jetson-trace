@@ -1,0 +1,530 @@
+{
+  "id": "Q2",
+  "type": "Meaningful product comparison",
+  "persona": "Sales representative supporting an industrial OEM",
+  "business_problem": "Two modules with the same memory and core counts look interchangeable; the differences (power ceiling, thermal limit, how the TOPS figure is stated) are what decide the design.",
+  "question": "A customer is choosing between the Jetson AGX Orin 64GB and the Jetson AGX Orin Industrial. What are the real engineering trade-offs, and who should pick which?",
+  "run_utc": "2026-12-21T18:05:53Z",
+  "plan": {
+    "action": "compare",
+    "products": [
+      "nvidia-jetson-agx-orin-64gb",
+      "nvidia-jetson-agx-orin-industrial"
+    ],
+    "attributes": [
+      "ai_tops",
+      "ai_tops_basis",
+      "gpu_cuda_cores",
+      "tensor_cores",
+      "cpu_cores",
+      "memory_gb",
+      "memory_type",
+      "memory_bandwidth_gbps",
+      "module_power_min_w",
+      "module_power_max_w",
+      "module_ttp_max_c",
+      "module_tj_max_c",
+      "operating_temp_min_c",
+      "operating_temp_max_c",
+      "operating_temp_condition",
+      "shock_rating",
+      "vibration_rating",
+      "humidity_rating",
+      "onboard_storage_gb",
+      "lifecycle_status",
+      "sdk_support",
+      "form_factor",
+      "mig_support",
+      "nvdla_engines",
+      "codec_summary",
+      "pcie_max_gen",
+      "max_ethernet_speed_gbps",
+      "gpu_architecture"
+    ]
+  },
+  "model": "claude-sonnet-5-5",
+  "provider": "claude",
+  "seconds": 3.5,
+  "answer": "Consider Jetson AGX Orin 64GB for the lower power ceiling, or Jetson AGX Orin Industrial for a higher plate temperature limit if your supply supports it. Confirm ambient conditions separately.",
+  "notes": [
+    "Only compare TOPS in the same mode with matching precision and known sparsity. Benchmark the intended workload before choosing.",
+    "No structured value for Module max junction temp (°C), Operating temp min (°C), Operating temp max (°C) and 12 other fields."
+  ],
+  "products": [
+    {
+      "id": "nvidia-jetson-agx-orin-64gb",
+      "name": "Jetson AGX Orin 64GB"
+    },
+    {
+      "id": "nvidia-jetson-agx-orin-industrial",
+      "name": "Jetson AGX Orin Industrial"
+    }
+  ],
+  "rows": [
+    {
+      "field": "ai_tops",
+      "label": "AI performance (TOPS)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "275 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-CAD4EFD6BC",
+            "qualifiers": [
+              "basis: INT8; sparse"
+            ],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "ai_tops",
+            "mode": "Default",
+            "value": "248 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-AA56E6632C",
+            "qualifiers": [
+              "basis: INT8; sparsity not stated"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "ai_tops_basis",
+      "label": "AI performance basis",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Default",
+            "value": "INT8; sparse",
+            "unit": null,
+            "evidence_id": "EV-D2780DE112",
+            "qualifiers": [
+              "matched summary figure '275 INT8 TOPS (sparse)' to table value 275 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Default",
+            "value": "INT8; sparsity not stated",
+            "unit": null,
+            "evidence_id": "EV-62979FDA44",
+            "qualifiers": [
+              "matched summary figure '248 INT8 TOPS' to table value 248 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "gpu_cuda_cores",
+      "label": "CUDA cores",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "gpu_cuda_cores",
+            "mode": "Default",
+            "value": "2,048",
+            "unit": "cores",
+            "evidence_id": "EV-3F6CC51BBD",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "gpu_cuda_cores",
+            "mode": "Default",
+            "value": "2,048",
+            "unit": "cores",
+            "evidence_id": "EV-D0FAF62EC5",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "tensor_cores",
+      "label": "Tensor cores",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "tensor_cores",
+            "mode": "Default",
+            "value": "64",
+            "unit": "cores",
+            "evidence_id": "EV-E3F6F9C811",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "tensor_cores",
+            "mode": "Default",
+            "value": "64",
+            "unit": "cores",
+            "evidence_id": "EV-86D3D722F4",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "cpu_cores",
+      "label": "CPU cores",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "cpu_cores",
+            "mode": "Default",
+            "value": "12",
+            "unit": "cores",
+            "evidence_id": "EV-8930506407",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "cpu_cores",
+            "mode": "Default",
+            "value": "12",
+            "unit": "cores",
+            "evidence_id": "EV-3F408AFC71",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "memory_gb",
+      "label": "Memory (GB)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "64 GB",
+            "unit": "GB",
+            "evidence_id": "EV-F68C180F2D",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "memory_gb",
+            "mode": "Default",
+            "value": "64 GB",
+            "unit": "GB",
+            "evidence_id": "EV-4BE3A8B612",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "memory_type",
+      "label": "Memory type",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "memory_type",
+            "mode": "Default",
+            "value": "LPDDR5",
+            "unit": null,
+            "evidence_id": "EV-3EF883727B",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "memory_type",
+            "mode": "Default",
+            "value": "LPDDR5",
+            "unit": null,
+            "evidence_id": "EV-9C391628BD",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "memory_bandwidth_gbps",
+      "label": "Memory bandwidth (GB/s)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "memory_bandwidth_gbps",
+            "mode": "Default",
+            "value": "204.8 GB/s",
+            "unit": "GB/s",
+            "evidence_id": "EV-D8F8E7FC7B",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "memory_bandwidth_gbps",
+            "mode": "Default",
+            "value": "204.8 GB/s",
+            "unit": "GB/s",
+            "evidence_id": "EV-D17BF66C25",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "module_power_min_w",
+      "label": "Module power envelope min (W)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "module_power_min_w",
+            "mode": "Default",
+            "value": "15 W",
+            "unit": "W",
+            "evidence_id": "EV-AE508F0712",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "module_power_min_w",
+            "mode": "Default",
+            "value": "15 W",
+            "unit": "W",
+            "evidence_id": "EV-00C34EF4C7",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "module_power_max_w",
+      "label": "Module power envelope max (W)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "60 W",
+            "unit": "W",
+            "evidence_id": "EV-0BF64281EA",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "module_power_max_w",
+            "mode": "Default",
+            "value": "75 W",
+            "unit": "W",
+            "evidence_id": "EV-8574AD74C4",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "module_ttp_max_c",
+      "label": "Module max TTP temp (°C)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "module_ttp_max_c",
+            "mode": "Default",
+            "value": "80 °C",
+            "unit": "°C",
+            "evidence_id": "EV-02579AA166",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "module_ttp_max_c",
+            "mode": "Default",
+            "value": "85 °C",
+            "unit": "°C",
+            "evidence_id": "EV-07A2F5F086",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "form_factor",
+      "label": "Form factor / connector",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "form_factor",
+            "mode": "Default",
+            "value": "699-pin B2B (100x87mm)",
+            "unit": null,
+            "evidence_id": "EV-699C577C70",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "form_factor",
+            "mode": "Default",
+            "value": "699-pin B2B (100x87mm)",
+            "unit": null,
+            "evidence_id": "EV-6F2346AB11",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "nvdla_engines",
+      "label": "NVDLA engines",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "nvdla_engines",
+            "mode": "Default",
+            "value": "2",
+            "unit": "engines",
+            "evidence_id": "EV-148FAA5431",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "nvdla_engines",
+            "mode": "Default",
+            "value": "2",
+            "unit": "engines",
+            "evidence_id": "EV-AA8BEF8F11",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "gpu_architecture",
+      "label": "GPU architecture",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "gpu_architecture",
+            "mode": "Default",
+            "value": "Ampere",
+            "unit": null,
+            "evidence_id": "EV-5B3602F086",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "gpu_architecture",
+            "mode": "Default",
+            "value": "Ampere",
+            "unit": null,
+            "evidence_id": "EV-9943F7464D",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "fp32_tflops",
+      "label": "FP32 performance (TFLOPS)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-64gb",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "5.3 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-512F231DC4",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ],
+        [
+          {
+            "product_id": "nvidia-jetson-agx-orin-industrial",
+            "attribute_id": "fp32_tflops",
+            "mode": "Default",
+            "value": "4.8 TFLOPS",
+            "unit": "TFLOPS",
+            "evidence_id": "EV-7F69BEF819",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    }
+  ],
+  "decision_record": null,
+  "snapshot": "6fe87b10b3f0d08014682c1fc621aa95e65b362a7680e8f2ba1fed3a6c87c15a",
+  "grounding_check": {
+    "passed": true,
+    "citations": 30,
+    "scope": "Structured product, field, mode, unit and value references"
+  }
+}

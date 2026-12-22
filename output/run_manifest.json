@@ -1,0 +1,170 @@
+{
+  "workbook": "Rapidflare_NVIDIA_Marketplace_Catalog.xlsx",
+  "published": true,
+  "generated_utc": "2026-12-22 15:54 UTC",
+  "inputs": [
+    {
+      "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+      "sha256": "77658d6655c0bc48a85b585f0b0f0bddfc86da9eb6055390b0c00dc9e0109e48",
+      "pages": 2,
+      "outcome": "Processed → 1 product (ai-blox-blox-mx1010-1)"
+    },
+    {
+      "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+      "sha256": "bf1c08696719d7545710813d4268d8cb2a92be4b107bebabbe1b973f37ea8ede",
+      "pages": 2,
+      "outcome": "Processed → 1 product (aetina-aib-mn33-s1)"
+    },
+    {
+      "file": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+      "sha256": "19dcf8abeb6968f49d5da2ff369c6ac95fee6da544b8b4d6e6bd36a325eae6b1",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-igx-orin-700)"
+    },
+    {
+      "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+      "sha256": "330665decfb546600cd011e2be3da090f47e84cf5ba3b35e4820b1bf026b2c2d",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-igx-t5000)"
+    },
+    {
+      "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+      "sha256": "13f34dc3933d2a5add00eaa9e9c2e2ab22d14307a92fae7a65d7154889466244",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-igx-thor-developer-kit-mini)"
+    },
+    {
+      "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+      "sha256": "3b3b7685d1fcde01425420e8f3938cc3d635dac2833b9875f8fbb3c5c3bda4dd",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-agx-orin-32gb)"
+    },
+    {
+      "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+      "sha256": "c45e0e3c632a7409bf15eb374357502c4cf3a5e909f5e4391943217a22ff9ec1",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-agx-orin-64gb)"
+    },
+    {
+      "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+      "sha256": "f9a22e404f4a54961715b3e7bfd2505c213bdc9de11e8c753951c8a1af475cab",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-agx-orin-industrial)"
+    },
+    {
+      "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+      "sha256": "bb69196b877644521f44d3ae0e7b9d593ed7e5980b7d08d626f709bf9dd2536f",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-agx-thor-t5000)"
+    },
+    {
+      "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+      "sha256": "be261db031639ea1748fcc0d214ceecce90bac10b03bc12ee6a38f81728b1a5d",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-agx-xavier-32gb)"
+    },
+    {
+      "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+      "sha256": "fabbf5336d24e01c5b19c2a35bd239243988d7c29eb43e2acab826699677408a",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-nano)"
+    },
+    {
+      "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+      "sha256": "6ebc0098461c1a3e2c71fe374dd018bbcd445c9e88960bc534e459500eb78849",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-orin-nx-16gb)"
+    },
+    {
+      "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+      "sha256": "83d70767a7296207706e00f9d77e13dfda452253c3dd4be53acf6f5ec14ddec7",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-orin-nano-8gb)"
+    },
+    {
+      "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+      "sha256": "4e6920aab56de61b72bc1452bde62e51fed74164058281fc5714043910486657",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-orin-nano-super-developer-kit)"
+    },
+    {
+      "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+      "sha256": "a3c72fbe3b5de3d69a2b7dac0b141bf78557c7673046a5a7343d28d0366f7f0b",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-t4000)"
+    },
+    {
+      "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+      "sha256": "3eaea85871c353203e464d8b286511e37fa1a80c0d54c05d0f0af0c394d1da63",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-tx2)"
+    },
+    {
+      "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+      "sha256": "a525e2cd2849351581899230aace3ca1b56a1a6b7e06d66b27cb2ab79f7e3f2a",
+      "pages": 1,
+      "outcome": "Processed → 1 product (nvidia-jetson-xavier-nx-16gb)"
+    },
+    {
+      "file": "Neousys_NRU_120S_datasheet.pdf",
+      "sha256": "aa8c081756ba5c41e8a9273b5c4fdfbb424a9fedccbef00e62ea07fba3ffd707",
+      "pages": 2,
+      "outcome": "Processed → 1 product (neousys-nru-120s)"
+    },
+    {
+      "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+      "sha256": "1132efa5ea87c1588cfc540b76303bb0c49a3fdf943ff4d749cb0f8e2e5d1951",
+      "pages": 2,
+      "outcome": "Processed → 1 product (seeed-studio-recomputer-industrial-j2012)"
+    },
+    {
+      "file": "Vecow_EAC_2100_datasheet.pdf",
+      "sha256": "70af9db61cba1113a365b913975aac05dbdabfdf2fbbc7a454b41d7170c57057",
+      "pages": 2,
+      "outcome": "Processed → 1 product (vecow-eac-2100)"
+    }
+  ],
+  "skipped_non_pdf": [],
+  "metrics": {
+    "Files in input folder": 20,
+    "PDFs discovered": 20,
+    "Non-PDF files skipped": 0,
+    "PDFs processed": 20,
+    "PDFs not processed": 0,
+    "Pages read": 25,
+    "Products identified": 20,
+    "Spec-table rows read": 466,
+    "Spec-table rows mapped to canonical attributes": 466,
+    "Unmapped labels": 0,
+    "Additional specs (kept verbatim)": 0,
+    "Documents quarantined": 0,
+    "Parse errors": 0,
+    "Populated values (facts)": 581,
+    "  of which from spec-table cells": 501,
+    "  of which from summary text": 37,
+    "  of which from title": 20,
+    "  of which rule-inferred": 5,
+    "  of which catalog links": 3,
+    "  of which from PDF metadata": 15,
+    "Values with file + page provenance": "581 / 581",
+    "Values flagged needs_review": 49,
+    "Issues — errors": 0,
+    "Issues — warnings": 6,
+    "Issues — info": 7,
+    "Independently checked values (reference set)": 234,
+    "  matching value AND page": 234,
+    "  mismatched": 0,
+    "  not extracted": 0,
+    "Issue type: applicability": 2,
+    "Issue type: commercial_text_ignored": 1,
+    "Issue type: configuration_dependent_figure": 1,
+    "Issue type: duplicate_text": 1,
+    "Issue type: family_only_link": 3,
+    "Issue type: module_not_in_catalog": 1,
+    "Issue type: optional_vs_standard": 1,
+    "Issue type: system_vs_module_mismatch": 1,
+    "Issue type: thermal_condition": 1,
+    "Issue type: unattributed_part_number": 1
+  },
+  "workbook_verification_problems": []
+}

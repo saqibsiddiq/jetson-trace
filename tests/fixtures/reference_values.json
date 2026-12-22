@@ -1,0 +1,1643 @@
+{
+ "_how": "Transcribed by visually reading page images rendered with pdftoppm (70 dpi), independently of the pipeline's text-layer extraction. Reviewer: Claude (AI-assisted review, outside the pipeline). Spot-check by a human reviewer is still recommended.",
+ "values": [
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "product_category",
+   "mode": "Default",
+   "value": "Module",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 32,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "memory_type",
+   "mode": "Default",
+   "value": "LPDDR5",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Default",
+   "value": 204.8,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "cpu_cores",
+   "mode": "Default",
+   "value": 8,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "tensor_cores",
+   "mode": "Default",
+   "value": 56,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 1792,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Base",
+   "value": 15,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Base",
+   "value": 40,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Super",
+   "value": 15,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Super",
+   "value": 60,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Base",
+   "value": 200,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Super",
+   "value": 241,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "ai_tops_basis",
+   "mode": "Base",
+   "value": "INT8; sparse",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Base",
+   "value": 3.8,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+   "attribute": "module_ttp_max_c",
+   "mode": "Default",
+   "value": 80,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 64,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Default",
+   "value": 204.8,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "cpu_cores",
+   "mode": "Default",
+   "value": 12,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 2048,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "tensor_cores",
+   "mode": "Default",
+   "value": 64,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 15,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 60,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 275,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 5.3,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+   "attribute": "module_ttp_max_c",
+   "mode": "Default",
+   "value": 80,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 64,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 15,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 75,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 248,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 4.8,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+   "attribute": "module_ttp_max_c",
+   "mode": "Default",
+   "value": 85,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 2048,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 128,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "memory_type",
+   "mode": "Default",
+   "value": "LPDDR5X",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Default",
+   "value": 273,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "cpu_cores",
+   "mode": "Default",
+   "value": 14,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 2560,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 40,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 130,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 1035,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "fp4_tflops",
+   "mode": "Default",
+   "value": 2070,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 8.064,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "module_ttp_max_c",
+   "mode": "Default",
+   "value": 80,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+   "attribute": "module_tj_max_c",
+   "mode": "Default",
+   "value": 115,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 64,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "cpu_cores",
+   "mode": "Default",
+   "value": 12,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 1536,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 40,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 70,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 600,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "fp4_tflops",
+   "mode": "Default",
+   "value": 1200,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 4.7,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "module_ttp_max_c",
+   "mode": "Default",
+   "value": 75,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_T4000_datasheet.pdf",
+   "attribute": "module_tj_max_c",
+   "mode": "Default",
+   "value": 115,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 32,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "memory_type",
+   "mode": "Default",
+   "value": "LPDDR4x",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Default",
+   "value": 136.5,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 512,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "tensor_cores",
+   "mode": "Default",
+   "value": 64,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 10,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 30,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 32,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 1.41,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 16,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 384,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+   "attribute": "tensor_cores",
+   "mode": "Default",
+   "value": 48,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 10,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 20,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 21,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 0.845,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+   "attribute": "module_tj_max_c",
+   "mode": "Default",
+   "value": 90,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 16,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Base",
+   "value": 10,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Base",
+   "value": 25,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Super",
+   "value": 10,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Super",
+   "value": 40,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Base",
+   "value": 102,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Super",
+   "value": 102,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Base",
+   "value": 100,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Super",
+   "value": 157,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Base",
+   "value": 1.88,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Super",
+   "value": 2.4,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "module_tj_max_c",
+   "mode": "Default",
+   "value": 105,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+   "attribute": "nvdla_engines",
+   "mode": "Default",
+   "value": 2,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 8,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Base",
+   "value": 7,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Base",
+   "value": 15,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Super",
+   "value": 25,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Base",
+   "value": 68,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Super",
+   "value": 102,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Base",
+   "value": 40,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Super",
+   "value": 67,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Super",
+   "value": 2.1,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "nvdla_engines",
+   "mode": "Default",
+   "value": 0,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+   "attribute": "cpu_cores",
+   "mode": "Default",
+   "value": 6,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "product_category",
+   "mode": "Default",
+   "value": "Developer Kit",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 8,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Base",
+   "value": 40,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Super",
+   "value": 67,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Base",
+   "value": 15,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Super",
+   "value": 25,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "operating_temp_min_c",
+   "mode": "Default",
+   "value": 0,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "operating_temp_max_c",
+   "mode": "Default",
+   "value": 35,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+   "attribute": "max_ethernet_speed_gbps",
+   "mode": "Default",
+   "value": 1,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 4,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "memory_bandwidth_gbps",
+   "mode": "Default",
+   "value": 25.6,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 128,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "tensor_cores",
+   "mode": "Default",
+   "value": 0,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "nvdla_engines",
+   "mode": "Default",
+   "value": 0,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 5,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 10,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 0.236,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_Nano_datasheet.pdf",
+   "attribute": "gpu_architecture",
+   "mode": "Default",
+   "value": "Maxwell",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 8,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 256,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+   "attribute": "cpu_cores",
+   "mode": "Default",
+   "value": 6,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 7.5,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 15,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 0.666,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+   "attribute": "lifecycle_status",
+   "mode": "Default",
+   "value": "EOL",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_Jetson_TX2_datasheet.pdf",
+   "attribute": "form_factor",
+   "mode": "Default",
+   "value": "400-pin B2B (50x87mm)",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+   "attribute": "product_category",
+   "mode": "Default",
+   "value": "Board Kit",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 64,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+   "attribute": "cpu_cores",
+   "mode": "Default",
+   "value": 12,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+   "attribute": "gpu_cuda_cores",
+   "mode": "Default",
+   "value": 2048,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 1705,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+   "attribute": "platform",
+   "mode": "Default",
+   "value": "NVIDIA IGX",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+   "attribute": "product_category",
+   "mode": "Default",
+   "value": "Module",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 128,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+   "attribute": "module_power_min_w",
+   "mode": "Default",
+   "value": 40,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+   "attribute": "module_power_max_w",
+   "mode": "Default",
+   "value": 130,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+   "attribute": "fp4_tflops",
+   "mode": "Default",
+   "value": 2070,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_T5000_datasheet.pdf",
+   "attribute": "part_number",
+   "mode": "Default",
+   "value": "900-23834-0080-000",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "product_category",
+   "mode": "Default",
+   "value": "Developer Kit",
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 128,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "fp4_tflops",
+   "mode": "Default",
+   "value": 2070,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "sfp_qsfp_ports",
+   "mode": "Default",
+   "value": 1,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "max_ethernet_speed_gbps",
+   "mode": "Default",
+   "value": 25,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "dim_1_mm",
+   "mode": "Default",
+   "value": 243.19,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "dim_2_mm",
+   "mode": "Default",
+   "value": 112.4,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "dim_3_mm",
+   "mode": "Default",
+   "value": 56.88,
+   "page": 1
+  },
+  {
+   "file": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+   "attribute": "installed_module",
+   "mode": "Default",
+   "value": "IGX T5000",
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "product_category",
+   "mode": "Default",
+   "value": "Integrated System",
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "manufacturer",
+   "mode": "Default",
+   "value": "Aetina",
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 8,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "onboard_storage_gb",
+   "mode": "Default",
+   "value": 128,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "ethernet_ports",
+   "mode": "Default",
+   "value": 3,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "poe_ports",
+   "mode": "Default",
+   "value": 2,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "poe_standard",
+   "mode": "Default",
+   "value": "802.3af",
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "poe_budget_w",
+   "mode": "Default",
+   "value": 30,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "usb_ports",
+   "mode": "Default",
+   "value": 4,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "mipi_camera_inputs",
+   "mode": "Default",
+   "value": 2,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "input_voltage_min_v",
+   "mode": "Default",
+   "value": 12,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "input_voltage_max_v",
+   "mode": "Default",
+   "value": 24,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "system_max_power_w",
+   "mode": "Default",
+   "value": 78,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "operating_temp_min_c",
+   "mode": "Default",
+   "value": -25,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "operating_temp_max_c",
+   "mode": "Default",
+   "value": 80,
+   "page": 1
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Base",
+   "value": 70,
+   "page": 2
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Super",
+   "value": 117,
+   "page": 2
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Base",
+   "value": 1.56,
+   "page": 2
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Super",
+   "value": 2.4,
+   "page": 2
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "weight_g",
+   "mode": "Default",
+   "value": 164,
+   "page": 2
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "installed_module",
+   "mode": "Default",
+   "value": "Jetson Orin NX 8GB",
+   "page": 2
+  },
+  {
+   "file": "Aetina_AIB_MN33_S1_datasheet.pdf",
+   "attribute": "lifecycle_status",
+   "mode": "Default",
+   "value": "Active",
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "manufacturer",
+   "mode": "Default",
+   "value": "AI Blox",
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "ethernet_ports",
+   "mode": "Default",
+   "value": 1,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "usb_ports",
+   "mode": "Default",
+   "value": 1,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "input_voltage_min_v",
+   "mode": "Default",
+   "value": 12,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "input_voltage_max_v",
+   "mode": "Default",
+   "value": 24,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "onboard_storage_gb",
+   "mode": "Default",
+   "value": 16,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "operating_temp_min_c",
+   "mode": "Default",
+   "value": -25,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "operating_temp_max_c",
+   "mode": "Default",
+   "value": 60,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "ip_rating",
+   "mode": "Default",
+   "value": "IP67",
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "weight_g",
+   "mode": "Default",
+   "value": 700,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 0.236,
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "cooling",
+   "mode": "Default",
+   "value": "Fanless",
+   "page": 1
+  },
+  {
+   "file": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+   "attribute": "module_family",
+   "mode": "Default",
+   "value": "Jetson Nano",
+   "page": 2
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "manufacturer",
+   "mode": "Default",
+   "value": "Neousys",
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "ethernet_ports",
+   "mode": "Default",
+   "value": 4,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "poe_ports",
+   "mode": "Default",
+   "value": 4,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "poe_standard",
+   "mode": "Default",
+   "value": "802.3at",
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "usb_ports",
+   "mode": "Default",
+   "value": 4,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "input_voltage_min_v",
+   "mode": "Default",
+   "value": 8,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "input_voltage_max_v",
+   "mode": "Default",
+   "value": 35,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "system_max_power_w",
+   "mode": "Default",
+   "value": 30,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 32,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "onboard_storage_gb",
+   "mode": "Default",
+   "value": 32,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "operating_temp_min_c",
+   "mode": "Default",
+   "value": -25,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "operating_temp_max_c",
+   "mode": "Default",
+   "value": 70,
+   "page": 1
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 22,
+   "page": 2
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "ai_tops_basis",
+   "mode": "Default",
+   "value": "INT8; dense",
+   "page": 2
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 1.41,
+   "page": 2
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "weight_g",
+   "mode": "Default",
+   "value": 2700,
+   "page": 2
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "lifecycle_status",
+   "mode": "Default",
+   "value": "EOL",
+   "page": 2
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "installed_module",
+   "mode": "Default",
+   "value": "Jetson AGX Xavier 32GB",
+   "page": 2
+  },
+  {
+   "file": "Neousys_NRU_120S_datasheet.pdf",
+   "attribute": "pcie_max_gen",
+   "mode": "Default",
+   "value": 3,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "manufacturer",
+   "mode": "Default",
+   "value": "Seeed Studio",
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "ethernet_ports",
+   "mode": "Default",
+   "value": 2,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "poe_ports",
+   "mode": "Default",
+   "value": 1,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "usb_ports",
+   "mode": "Default",
+   "value": 5,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "mipi_camera_inputs",
+   "mode": "Default",
+   "value": 2,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "input_voltage_min_v",
+   "mode": "Default",
+   "value": 12,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "input_voltage_max_v",
+   "mode": "Default",
+   "value": 24,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 16,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "onboard_storage_gb",
+   "mode": "Default",
+   "value": 128,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "operating_temp_min_c",
+   "mode": "Default",
+   "value": -20,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "operating_temp_max_c",
+   "mode": "Default",
+   "value": 60,
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "operating_temp_condition",
+   "mode": "Default",
+   "value": "Requires airflow",
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "cooling",
+   "mode": "Default",
+   "value": "Fanless",
+   "page": 1
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 21,
+   "page": 2
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "ip_rating",
+   "mode": "Default",
+   "value": "IP40",
+   "page": 2
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "weight_g",
+   "mode": "Default",
+   "value": 1570,
+   "page": 2
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "lifecycle_status",
+   "mode": "Default",
+   "value": "EOL",
+   "page": 2
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "installed_module",
+   "mode": "Default",
+   "value": "Jetson Xavier NX 16GB",
+   "page": 2
+  },
+  {
+   "file": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+   "attribute": "pcie_max_gen",
+   "mode": "Default",
+   "value": 4,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "manufacturer",
+   "mode": "Default",
+   "value": "Vecow",
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "ethernet_ports",
+   "mode": "Default",
+   "value": 4,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "poe_ports",
+   "mode": "Default",
+   "value": 2,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "poe_standard",
+   "mode": "Default",
+   "value": "802.3at",
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "usb_ports",
+   "mode": "Default",
+   "value": 6,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "gmsl_camera_inputs",
+   "mode": "Default",
+   "value": 4,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "input_voltage_min_v",
+   "mode": "Default",
+   "value": 9,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "input_voltage_max_v",
+   "mode": "Default",
+   "value": 50,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "memory_gb",
+   "mode": "Default",
+   "value": 8,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "onboard_storage_gb",
+   "mode": "Default",
+   "value": 16,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "operating_temp_min_c",
+   "mode": "Default",
+   "value": -20,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "operating_temp_max_c",
+   "mode": "Default",
+   "value": 65,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "cooling",
+   "mode": "Default",
+   "value": "Fanless",
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "ai_tops",
+   "mode": "Default",
+   "value": 21,
+   "page": 2
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "fp32_tflops",
+   "mode": "Default",
+   "value": 0.845,
+   "page": 2
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "weight_g",
+   "mode": "Default",
+   "value": 1300,
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "certifications",
+   "mode": "Default",
+   "value": "CE; FCC; EN50155; EN50121-3-2",
+   "page": 1
+  },
+  {
+   "file": "Vecow_EAC_2100_datasheet.pdf",
+   "attribute": "lifecycle_status",
+   "mode": "Default",
+   "value": "Active",
+   "page": 1
+  }
+ ]
+}

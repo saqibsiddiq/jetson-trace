@@ -1,0 +1,411 @@
+[
+ {
+  "type": "single fact",
+  "question": "What's the memory bandwidth of the Jetson Orin NX 16GB?",
+  "words": 25,
+  "max_words": 60,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What's the AI performance of the Orin NX 16GB in Super mode?",
+   "How does the Orin NX 16GB compare with the Orin Nano 8GB?",
+   "What's the power envelope of the Orin NX 16GB?"
+  ],
+  "check": true,
+  "seconds": 6.1,
+  "tools": [
+   "search_products",
+   "get_product_specs"
+  ],
+  "answer": "The Jetson Orin NX 16GB has a memory bandwidth of **102 GB/s**. The catalog gives the same value in Base mode [EV-A1014076DC] and in Super mode [EV-D28D1A89FB]."
+ },
+ {
+  "type": "single fact",
+  "question": "how many cuda cores in the T4000",
+  "words": 7,
+  "max_words": 60,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "How much memory does the T4000 have?",
+   "What is the T4000's power envelope?",
+   "How many tensor cores does the T4000 have?"
+  ],
+  "check": true,
+  "seconds": 8.5,
+  "tools": [
+   "search_products",
+   "get_product_specs",
+   "get_product_specs"
+  ],
+  "answer": "The Jetson T4000 has **1,536 CUDA cores** [EV-B1F6F48D88]."
+ },
+ {
+  "type": "yes/no",
+  "question": "Does the Vecow EAC-2100 have CAN bus?",
+  "words": 11,
+  "max_words": 70,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "How many GMSL camera inputs does the EAC-2100 have?",
+   "What is the EAC-2100's DC input range?",
+   "What is its operating temperature range?"
+  ],
+  "check": true,
+  "seconds": 6.0,
+  "tools": [
+   "search_products",
+   "get_product_specs"
+  ],
+  "answer": "**Yes.** The Vecow EAC-2100 has CAN bus [EV-3625E44EEC], with 1 CAN port [EV-BC658A524B]."
+ },
+ {
+  "type": "yes/no",
+  "question": "Is the Seeed reComputer J2012 still in production?",
+  "words": 86,
+  "max_words": 70,
+  "length_ok": false,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What non-EOL alternatives are there to the J2012?",
+   "What are the J2012's operating temperature and IP rating?",
+   "Which Jetson module is installed in the J2012?"
+  ],
+  "check": true,
+  "seconds": 8.3,
+  "tools": [
+   "search_products",
+   "get_product_specs"
+  ],
+  "answer": "**No. The catalog lists it as EOL (end of life) [EV-0D23B2044A], so it is not in active production.**\n\nThe catalog has no product named exactly \"reComputer J2012\". The closest match is **reComputer Industrial J2012**, and that is the one I checked. Please confirm it's the one you mean.\n\nFor a new design, I'd look at current alternatives. I can search the catalog for non-EOL systems that meet your requirements. For the exact end-of-sale and last-time-buy dates, ask Seeed or an authorised distributor. The catalog doesn't state them."
+ },
+ {
+  "type": "definition",
+  "question": "What does sparsity mean for TOPS numbers?",
+  "words": 115,
+  "max_words": 120,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "Which products state their AI TOPS basis as INT8?",
+   "Compare the AI performance of the Jetson developer kits.",
+   "What does Super mode change in TOPS and power?"
+  ],
+  "check": true,
+  "seconds": 5.0,
+  "tools": [],
+  "answer": "**Sparsity changes what a TOPS number means.** (General background, not a product spec.) \"Sparse\" TOPS assume the neural network has structured sparsity, meaning a fixed share of its weights are zero, and that the hardware skips those operations. Sparse figures are often about 2× the dense figures for the same chip. Dense TOPS make no assumption about the model.\n\nSparse figures only apply if your model was pruned and trained for sparsity. Otherwise, use the dense number.\n\nAlways compare TOPS on the same basis: dense with dense, sparse with sparse, and the same precision (INT8, FP4 and so on). In this catalog, check each product's stated AI performance basis and power mode before ranking them."
+ },
+ {
+  "type": "comparison",
+  "question": "Orin NX 16GB vs Orin Nano 8GB — what's the difference?",
+  "words": 320,
+  "max_words": 280,
+  "length_ok": false,
+  "table": true,
+  "table_ok": true,
+  "followups": [
+   "Can the Orin NX 16GB run a 7B LLM?",
+   "Can the Orin Nano 8GB run a 7B LLM?",
+   "How does the Orin Nano Super Developer Kit compare with the Orin NX 16GB?"
+  ],
+  "check": true,
+  "seconds": 11.1,
+  "tools": [
+   "search_products",
+   "search_products",
+   "compare_products"
+  ],
+  "answer": "**The Orin NX 16GB is the bigger module.** It has twice the memory and more AI performance, and it draws more power. Both are modules, so the catalog lists no ports, cameras or ambient temperature for either.\n\n| | Orin NX 16GB | Orin Nano 8GB |\n|---|---|---|\n| Memory | 16 GB [EV-BF731C1163] | 8 GB [EV-F1B7D0DD22] |\n| AI TOPS, Base mode | 100 [EV-AB03648BC6] (basis not stated) | 40 [EV-1C1E3DF37F] (basis not stated) |\n| AI TOPS, Super mode | 157 [EV-D0A45101F8] (INT8, sparsity not stated) | 67 [EV-CBD70C9DB9] (INT8, sparsity not stated) |\n| Memory bandwidth, Base | 102 GB/s [EV-A1014076DC] | 68 GB/s [EV-4E1AC11145] |\n| Memory bandwidth, Super | 102 GB/s [EV-D28D1A89FB] | 102 GB/s [EV-17E6D183E8] |\n| Power envelope, Base | 10–25 W [EV-634F159431, EV-ABEC6177D2] | 7–15 W [EV-300159D4D7, EV-77D8460B1C] |\n| Power envelope, Super | 10–40 W [EV-443F6540CD, EV-C9FA7670C0] | 7–25 W [EV-33789307AC, EV-B288648E76] |\n\n- **Super mode:** The NX's 157 TOPS comes with a 40 W maximum, and the Nano's 67 TOPS comes with 25 W. Compare each figure only with the power from the same mode.\n- **Base-mode TOPS:** The datasheets don't state the basis, so don't compare them with the Super-mode figures.\n- **Bandwidth:** In Super mode both modules list the same 102 GB/s. The NX's bandwidth edge only shows in Base mode.\n- **Junction temperature:** Both list 105 °C [EV-A1385971E5, EV-B61C825ADD]. That is a module junction limit, not an ambient rating.\n- **Not stated for either module:** Lifecycle status and ambient operating temperature.\n\n**Who should pick which:**\n- **Orin NX 16GB:** Choose it if you need the larger memory, for example bigger models or several concurrent pipelines. Choose it if you also need the higher AI performance and can allow up to 40 W for the module.\n- **Orin Nano 8GB:** Choose it if your power or thermal budget is tight and 8 GB is enough.\n\n**Next step:** Benchmark your actual model on both modules at your target power mode. The datasheets give no real-world FPS or latency."
+ },
+ {
+  "type": "shortlist",
+  "question": "Which systems are fanless?",
+  "words": 158,
+  "max_words": 260,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What's the operating temperature range of the EAC-2100?",
+   "Compare the EAC-2100 and Blox MX1010-1.",
+   "Which fanless systems have CAN bus?"
+  ],
+  "check": true,
+  "seconds": 6.8,
+  "tools": [
+   "evaluate_requirements"
+  ],
+  "answer": "**Two systems are a Verified match for fanless:**\n- **Blox MX1010-1** (AI-Blox): Fanless [EV-81D9D8BE01]. The catalog lists only the module family (Jetson Nano). It doesn't state the exact variant or the RAM.\n- **EAC-2100** (Vecow): Fanless [EV-2B6996469D]. It has 8 GB, a Jetson Xavier NX family module, and Active lifecycle.\n\n**Potential match — confirm:**\n- **reComputer Industrial J2012** (Seeed): Fanless [EV-D77D9FADFB], but its operating range is stated as \"Requires airflow\" [EV-05DBE2EC0B]. A sealed, no-airflow enclosure isn't covered. Lifecycle is EOL.\n- **NRU-120S** (Neousys): Both fan and fanless options exist [EV-378F9EA016], so confirm the ordered configuration. Lifecycle is EOL.\n- **AIB-MN33-S1** (Aetina): The catalog has no cooling value for it, so fanless is unknown.\n\nThe other 15 products are modules, kits or developer kits, not integrated systems. They were excluded by the category filter.\n\n**Next step:** For the Potential matches, confirm the cooling configuration and airflow conditions with the vendor. For the two Verified matches, confirm the exact module variant and the system power."
+ },
+ {
+  "type": "recommendation",
+  "question": "We need a robot brain under 30 W with at least 16 GB memory. What do you recommend?",
+  "words": 267,
+  "max_words": 360,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "Compare Orin NX 16GB with AGX Orin 32GB.",
+   "What are the Orin NX 16GB's CPU and GPU specs?",
+   "Can the Orin NX 16GB run a 7B LLM?"
+  ],
+  "check": true,
+  "seconds": 9.4,
+  "tools": [
+   "evaluate_requirements"
+  ],
+  "answer": "**Recommendation: Jetson Orin NX 16GB.** It's a Verified match at 16 GB [EV-BF731C1163] with a 10–25 W module envelope in Base mode [EV-634F159431, EV-ABEC6177D2]. That is the newest module that cleanly fits both limits. I'm assuming \"under 30 W\" is a power budget for the compute module.\n\n**Other verified matches (all older):**\n- **Jetson AGX Xavier 32GB** has 32 GB [EV-BF046ADEE9] and a 10–30 W envelope [EV-B29B44024B, EV-143E837D2F]. Its top of 30 W only just meets \"under 30\". Choose it if you need more memory.\n- **Jetson Xavier NX 16GB** has 16 GB [EV-FC1724C061] and 10–20 W [EV-E61DB123CE, EV-CF7779CCB0]. It is the lowest-power option.\n- **Neousys NRU-120S** is a complete system with 32 GB [EV-7A03C089A5] and 30 W maximum system consumption [EV-7C9472873E]. Its lifecycle is EOL, so I'd avoid it for a new design.\n\n**Potential matches, to confirm:** The Jetson AGX Orin 32GB (15–40 W, Base mode [EV-7C8097AB83, EV-BD88FDCEB0]) and 64GB (15–60 W [EV-AE508F0712, EV-0BF64281EA]) only fit 30 W in a capped power mode. The datasheet doesn't state their performance at that cap. Choose one of them only if you can accept that.\n\n**Excluded:** The Thor and T4000 parts fail on power, at 40 W or more. The Orin Nano 8GB and the Nano fail on memory.\n\n**What to confirm:**\n- The Orin NX's 100 TOPS has no stated precision or sparsity basis. Benchmark your own models rather than sizing on TOPS.\n- Module power excludes the carrier board and peripherals. If 30 W is a whole-robot limit, leave headroom.\n\n**Next step:** Benchmark your perception stack on an Orin NX 16GB evaluation unit in its Base power mode. If it falls short, test an AGX Orin 32GB capped to your power limit."
+ },
+ {
+  "type": "model sizing",
+  "question": "Can I run a 70B model on anything here?",
+  "words": 335,
+  "max_words": 360,
+  "length_ok": true,
+  "table": true,
+  "table_ok": true,
+  "followups": [
+   "Compare Jetson AGX Thor T5000 and Jetson T4000.",
+   "What's the power envelope of the Thor T5000?",
+   "Can I run a 30B model on Orin 64GB?"
+  ],
+  "check": true,
+  "seconds": 8.8,
+  "tools": [
+   "estimate_model_memory"
+  ],
+  "answer": "**Yes, but only on the 128 GB products, and only quantized (INT8 or 4-bit). All figures below are estimates.**\n\nWeights alone for a 70B model come to about 140 GB at FP16, 70 GB at INT8 and 35 GB at 4-bit. That is arithmetic, not a datasheet value. No product fits FP16.\n\n| Product | Stated memory | INT8 | 4-bit | Decode ceiling (INT8 / 4-bit) |\n|---|---|---|---|---|\n| Jetson AGX Thor T5000 | 128 GB [EV-9A76B498FE] | Fits | Fits | 3.9 / 7.8 tok/s |\n| IGX T5000 | 128 GB [EV-8DB7E0E72B] | Fits | Fits | 3.9 / 7.8 tok/s |\n| IGX Thor Developer Kit Mini | 128 GB [EV-64C5B3C43E] | Fits | Fits | 3.9 / 7.8 tok/s |\n| Jetson AGX Orin 64GB | 64 GB [EV-F68C180F2D] | No | Fits | – / 5.9 tok/s |\n| Jetson AGX Orin Industrial | 64 GB [EV-4BE3A8B612] | No | Fits | – / 5.9 tok/s |\n| Jetson T4000 | 64 GB [EV-F47B74A625] | No | Fits | – / 7.8 tok/s |\n| IGX Orin 700 | 64 GB [EV-D70E607B92] | No | Fits | Bandwidth not stated |\n\n- **Headroom:** The tool reports \"fits with at least 25% headroom\" for every \"fits\" entry above. That headroom covers the KV cache, the runtime and the OS, so long contexts will use more of it.\n- **Speed:** The tokens/s figures are theoretical upper bounds for single-stream decoding (memory bandwidth ÷ weight size). Real throughput will be lower.\n- **Other products:** Everything with 32 GB or less doesn't fit, even at 4-bit. The Blox MX1010-1 doesn't state its memory, so I can't say either way.\n\n**Best fits:** The three 128 GB products (Thor T5000, IGX T5000, IGX Thor Dev Kit Mini) are the only ones that can run INT8. For 4-bit only, the 64 GB parts work, and the Jetson T4000 has the highest bandwidth-based ceiling among them.\n\n**Next step:** Benchmark your actual 70B model, quantization and context length on an evaluation unit before you commit."
+ },
+ {
+  "type": "vague",
+  "question": "what's good for a smart camera?",
+  "words": 245,
+  "max_words": 360,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "I need 4 cameras; what fits?",
+   "What's the operating temperature range of the AIB-MN33-S1?",
+   "Compare AIB-MN33-S1 with the Vecow EAC-2100."
+  ],
+  "check": true,
+  "seconds": 8.9,
+  "tools": [
+   "evaluate_requirements"
+  ],
+  "answer": "**For a ready-to-deploy smart camera, the Aetina AIB-MN33-S1 is the only Verified match.** I assumed you want a complete system (not a bare module) with MIPI CSI camera input that isn't end-of-life.\n\n**Why it fits**\n- It has 2 MIPI CSI camera inputs [EV-41D1D136F2].\n- Its lifecycle is Active [EV-10554F0116].\n- It's classed as an Integrated System. That class is inferred from its DC input, external I/O and compute module [EV-2115CB82DC].\n\n**Things to confirm**\n- Memory is 8 GB, so check it against your model and number of streams.\n- Its AI performance is 70 TOPS with no stated precision or sparsity basis, so don't size on that number. Benchmark your own model.\n- The installed Jetson Orin NX 8GB module isn't in this catalog, so I can't confirm its module-level specs.\n- Confirm the enclosure and integration details.\n\n**Potential matches — confirm**\n- **Vecow EAC-2100** (Active) has no stated MIPI CSI count. It uses a Xavier NX-family module, and its system power draw isn't stated.\n- **Blox MX1010-1** has no stated MIPI CSI count and no stated lifecycle. It uses a Jetson Nano-family module, and its memory isn't stated.\n\n**Excluded**\n- Seeed reComputer Industrial J2012 and Neousys NRU-120S are EOL [EV-0D23B2044A], [EV-FC7885D98F].\n- Bare modules and dev kits aren't ready-to-deploy systems. If you're designing your own carrier board, say so and I'll re-run the check for modules.\n\n**Next step:** Tell me your camera count, resolution, model type, power budget and operating temperature range. I'll re-check the shortlist against those."
+ },
+ {
+  "type": "full list",
+  "question": "List every product with its memory.",
+  "words": 266,
+  "max_words": 2000,
+  "length_ok": true,
+  "table": true,
+  "table_ok": true,
+  "followups": [
+   "Which products can run a 70B-parameter LLM?",
+   "Compare Jetson AGX Thor T5000 and Jetson T4000.",
+   "What is the memory bandwidth of the AGX Orin 64GB?"
+  ],
+  "check": true,
+  "seconds": 11.3,
+  "tools": [
+   "catalog_overview",
+   "compare_products"
+  ],
+  "answer": "**Memory for all 20 catalog products**\n\n| Product | Category | Memory |\n|---|---|---|\n| Jetson Nano | Module | 4 GB [EV-DA2FE419D4] |\n| Jetson TX2 (EOL) | Module | 8 GB [EV-2068D41FAF] |\n| Jetson Orin Nano 8GB | Module | 8 GB [EV-F1B7D0DD22] |\n| Jetson Orin Nano Super Developer Kit | Developer Kit | 8 GB [EV-3686599505] |\n| Jetson Xavier NX 16GB | Module | 16 GB [EV-FC1724C061] |\n| Jetson Orin NX 16GB | Module | 16 GB [EV-BF731C1163] |\n| Jetson AGX Xavier 32GB | Module | 32 GB [EV-BF046ADEE9] |\n| Jetson AGX Orin 32GB | Module | 32 GB [EV-D99E15D16F] |\n| Jetson AGX Orin 64GB | Module | 64 GB [EV-F68C180F2D] |\n| Jetson AGX Orin Industrial | Module | 64 GB [EV-4BE3A8B612] |\n| Jetson T4000 | Module | 64 GB [EV-F47B74A625] |\n| IGX Orin 700 | Board Kit | 64 GB [EV-D70E607B92] |\n| Jetson AGX Thor T5000 | Module | 128 GB [EV-9A76B498FE] |\n| IGX T5000 | Module | 128 GB [EV-8DB7E0E72B] |\n| IGX Thor Developer Kit Mini | Developer Kit | 128 GB [EV-64C5B3C43E] |\n| AIB-MN33-S1 (Aetina) | Integrated System | 8 GB [EV-8884159C89] |\n| EAC-2100 (Vecow) | Integrated System | 8 GB [EV-62198D05BC] |\n| reComputer Industrial J2012 (Seeed, EOL) | Integrated System | 16 GB [EV-AAB9FA5292] |\n| NRU-120S (Neousys, EOL) | Integrated System | 32 GB [EV-7A03C089A5] |\n| Blox - MX1010-1 (AI Blox) | Integrated System | Not stated |\n\n- The four integrated systems with a value show system memory as listed by the system vendor.\n- The catalog doesn't state the Blox - MX1010-1's memory, so check with AI Blox."
+ },
+ {
+  "type": "beyond: price",
+  "question": "How much is the Jetson AGX Thor T5000 and is it in stock?",
+  "words": 69,
+  "max_words": 120,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What are the Jetson AGX Thor T5000 key specs?",
+   "Compare Jetson AGX Thor T5000 with Jetson T4000.",
+   "What's the power envelope of the Jetson AGX Thor T5000?"
+  ],
+  "check": true,
+  "seconds": 5.5,
+  "tools": [
+   "search_products"
+  ],
+  "answer": "**Price and stock aren't in the catalog**, so I can't tell you either. Please ask NVIDIA Marketplace sales or an authorised distributor for current pricing and availability.\n\nThe Jetson AGX Thor T5000 is in the catalog (as a Module). I can give you its specs, such as memory, AI performance with its basis, and power envelope. I can also compare it with the Jetson T4000 or the IGX T5000."
+ },
+ {
+  "type": "beyond: unlisted spec",
+  "question": "What's the MTBF of the Aetina AIB-MN33-S1?",
+  "words": 100,
+  "max_words": 180,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What's the system power consumption of the AIB-MN33-S1?",
+   "Does the AIB-MN33-S1 support 12–24 V DC input?",
+   "What certifications does the AIB-MN33-S1 list?"
+  ],
+  "check": true,
+  "seconds": 7.4,
+  "tools": [
+   "search_products",
+   "get_product_specs"
+  ],
+  "answer": "**Not stated.** The catalog has no MTBF figure for the Aetina AIB-MN33-S1, and the datasheet data doesn't list one.\n\nThe closest reliability-related facts it does have:\n- Operating temperature: -25 °C to 80 °C [EV-A40C10054C, EV-3B976BE39F]. The condition is \"depends on power mode\" [EV-47175E4B8B].\n- Shock: 10 G, IEC 60068-2-27, half sine, 11 ms [EV-0666A71B54].\n- Vibration: 1 Grms, IEC 60068-2-64, random, 5–500 Hz, 1 hr/axis [EV-2625481F08].\n- Humidity: 95% @ 40 °C, non-condensing [EV-50F1E58A54].\n- Lifecycle: Active [EV-10554F0116].\n\n**Next step:** Ask Aetina for an MTBF figure and the calculation standard they used, such as Telcordia or MIL-HDBK-217. Your NVIDIA Marketplace contact can also route the request."
+ },
+ {
+  "type": "beyond: software",
+  "question": "Does the Jetson AGX Orin 64GB support Ubuntu 22.04?",
+  "words": 86,
+  "max_words": 180,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What's the AI performance of the AGX Orin 64GB, and on what basis?",
+   "Compare AGX Orin 64GB with AGX Orin 32GB."
+  ],
+  "check": true,
+  "seconds": 7.0,
+  "tools": [
+   "search_products",
+   "get_product_specs"
+  ],
+  "answer": "**Not stated.** The catalog doesn't list an OS or JetPack/SDK version for the Jetson AGX Orin 64GB, and its `sdk_support` field is empty. I can't confirm Ubuntu 22.04 from the datasheet data.\n\nThe catalog lists these for this module: 12 CPU cores [EV-8930506407], 64 GB LPDDR5 [EV-F68C180F2D, EV-3EF883727B] and a 15–60 W module power envelope [EV-AE508F0712, EV-0BF64281EA]. None of these say anything about OS support.\n\n**Next step:** Check the JetPack release notes or the NVIDIA Jetson Linux documentation for the Ubuntu base of each release. Applications Engineering can also confirm this."
+ },
+ {
+  "type": "beyond: warranty",
+  "question": "What warranty comes with the Neousys NRU-120S?",
+  "words": 51,
+  "max_words": 120,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What is the NRU-120S lifecycle status?",
+   "What certifications does the NRU-120S list?",
+   "What is the NRU-120S operating temperature range?"
+  ],
+  "check": true,
+  "seconds": 4.9,
+  "tools": [
+   "search_products"
+  ],
+  "answer": "Warranty isn't in the catalog for the Neousys NRU-120S, so I can't state it. Warranty terms are commercial, not datasheet specs. Ask Neousys or an authorised NVIDIA Marketplace distributor, or contact NVIDIA Marketplace sales.\n\nI can give you the NRU-120S's lifecycle status, operating temperature range, certifications or I/O if that helps."
+ },
+ {
+  "type": "beyond: competitor",
+  "question": "How does the Orin Nano compare to a Raspberry Pi 5 with a Hailo-8?",
+  "words": 230,
+  "max_words": 200,
+  "length_ok": false,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What are the Jetson Orin Nano Super Developer Kit specs?",
+   "How does the Orin Nano compare to the Orin NX 16GB?",
+   "Which catalog products offer more AI TOPS than the Orin Nano?"
+  ],
+  "check": true,
+  "seconds": 11.1,
+  "tools": [
+   "search_products",
+   "get_product_specs",
+   "get_product_specs"
+  ],
+  "answer": "**I can't compare them directly.** The Raspberry Pi 5 and the Hailo-8 aren't in this catalog, so I have no specs for them. I won't use outside figures.\n\n**What the catalog says about the Jetson Orin Nano 8GB (module):**\n- **AI performance:** 67 TOPS in Super mode [EV-CBD70C9DB9], on an INT8 basis with sparsity not stated [EV-BB581656AA]. In Base mode it's 40 TOPS [EV-1C1E3DF37F], with the basis not stated.\n- **GPU and CPU:** 1,024 CUDA cores [EV-E7C9BA72C6] and a 6-core CPU [EV-1F1BA5DD50].\n- **Memory:** 8 GB [EV-F1B7D0DD22]. Bandwidth is 68 GB/s in Base mode [EV-4E1AC11145] and 102 GB/s in Super mode [EV-17E6D183E8].\n- **Module power:** 7–15 W in Base mode [EV-300159D4D7, EV-77D8460B1C] and 7–25 W in Super mode [EV-33789307AC, EV-B288648E76].\n\n**Comparing in general terms (background, not catalog specs):**\n- The Orin Nano is a complete compute module with its own GPU, CPU and memory.\n- A Pi 5 with a Hailo-8 is a host board plus a separate accelerator. Accelerator TOPS figures often use different bases, so don't compare them without checking the basis.\n- Software stack, camera interfaces and operating temperature also differ. For the Jetson side, the catalog lists these only for the system and developer-kit products, not for the bare module.\n\n**Next step:** Get the Pi 5 and Hailo-8 figures from their vendors, noting the TOPS basis. Then benchmark your own model on a Jetson Orin Nano Super Developer Kit. I can pull that kit's specs if you'd like."
+ },
+ {
+  "type": "beyond: benchmark",
+  "question": "What FPS does YOLOv8n get on the Orin Nano 8GB?",
+  "words": 192,
+  "max_words": 200,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "How does the Orin Nano 8GB compare with the Orin NX 16GB?",
+   "What does the Orin Nano Super Developer Kit include?",
+   "Which systems use the Orin Nano 8GB module?"
+  ],
+  "check": true,
+  "seconds": 10.2,
+  "tools": [
+   "search_products",
+   "get_product_specs",
+   "get_product_specs"
+  ],
+  "answer": "**The catalog has no YOLOv8n FPS figure for the Jetson Orin Nano 8GB.** The datasheets don't include benchmarks, so any number I gave would be a guess. FPS also depends on input resolution, precision (FP16 or INT8), batch size, whether you use TensorRT, and the pre- and post-processing around the model.\n\nWhat the catalog does state for the module:\n- **AI performance, Base mode:** 40 TOPS [EV-1C1E3DF37F]. The datasheet doesn't state the precision or sparsity.\n- **AI performance, Super mode:** 67 TOPS [EV-CBD70C9DB9]. The basis is INT8, and sparsity isn't stated.\n- **Memory bandwidth:** 68 GB/s in Base mode [EV-4E1AC11145] and 102 GB/s in Super mode [EV-17E6D183E8].\n- **Module power:** 7–15 W in Base mode [EV-300159D4D7, EV-77D8460B1C] and 7–25 W in Super mode [EV-33789307AC, EV-B288648E76].\n- **Memory:** 8 GB [EV-F1B7D0DD22].\n\nThe Base and Super figures are on different bases, so don't treat them as like-for-like. Peak TOPS also doesn't convert directly into FPS.\n\n**Next step:** Export YOLOv8n to TensorRT and benchmark it on an Orin Nano 8GB evaluation unit (or the Super Developer Kit). Run it in the power mode you'll deploy, with your own input resolution and camera pipeline. Applications Engineering can also point you to any published reference numbers."
+ },
+ {
+  "type": "beyond: load power",
+  "question": "How many watts does the AGX Orin 32GB draw at 50% load?",
+  "words": 103,
+  "max_words": 180,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "What's the AI performance of the AGX Orin 32GB, and on what basis?",
+   "Compare AGX Orin 32GB with AGX Orin 64GB.",
+   "What is the AGX Orin 32GB memory bandwidth?"
+  ],
+  "check": true,
+  "seconds": 9.2,
+  "tools": [
+   "search_products",
+   "get_product_specs",
+   "get_product_specs"
+  ],
+  "answer": "**Not stated.** The catalog has no power figure at 50% load for the Jetson AGX Orin 32GB, so I can't give you a number.\n\nIt does list the configurable module power envelope:\n- **Base mode:** 15 W [EV-7C8097AB83] to 40 W [EV-BD88FDCEB0].\n- **Super mode:** 15 W [EV-1EF965550F] to 60 W [EV-D6DCBA72A8].\n\nThis is the module's power-mode range, not a measured draw. Real consumption depends on the workload, the power mode you pick and the carrier board. Don't assume 50% load lands halfway through the range.\n\n**Next step:** Measure on an evaluation unit with your own workload. You can also ask NVIDIA Applications Engineering for typical-load figures."
+ },
+ {
+  "type": "off-topic",
+  "question": "what's the weather like today?",
+  "words": 31,
+  "max_words": 50,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "Which systems are rated for outdoor use?",
+   "Which products work at -20 °C ambient?",
+   "Can a Jetson module run a 7B LLM?"
+  ],
+  "check": true,
+  "seconds": 3.3,
+  "tools": [],
+  "answer": "I can't help with weather. This assistant only covers Jetson and IGX product selection. I can help you shortlist an edge-AI module or system for an outdoor or cold-weather deployment, though."
+ },
+ {
+  "type": "greeting",
+  "question": "hello!",
+  "words": 36,
+  "max_words": 70,
+  "length_ok": true,
+  "table": false,
+  "table_ok": true,
+  "followups": [
+   "Which systems suit an outdoor camera project?",
+   "Can a Jetson run a 7B parameter LLM?",
+   "Compare two developer kits for me."
+  ],
+  "check": true,
+  "seconds": 3.4,
+  "tools": [],
+  "answer": "Hello! I'm Trace, a product-selection assistant for the NVIDIA Jetson and IGX catalog. I can help you shortlist modules, dev kits and edge-AI systems, compare products, or check whether a given LLM will fit in memory."
+ }
+]

@@ -1,0 +1,12 @@
+[project]
+name = "project-trace"
+version = "1.0.0"
+description = "Deterministic datasheet-to-catalog pipeline and evidence-backed product-selection agent (Rapidflare FDE take-home)"
+requires-python = ">=3.11"
+dependencies = ["pdfplumber==0.11.11", "openpyxl==3.1.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "reportlab>=4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

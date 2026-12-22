@@ -1,0 +1,151 @@
+{
+  "id": "Q1",
+  "type": "Exact specification retrieval",
+  "persona": "Distributor field application engineer preparing a quote",
+  "business_problem": "Headline TOPS numbers are quoted without the mode and power they need; customers later discover the thermal design must handle more power.",
+  "question": "What is the maximum AI performance of the Jetson Orin NX 16GB, and under what conditions?",
+  "run_utc": "2026-12-21T18:05:49Z",
+  "plan": {
+    "action": "lookup",
+    "products": [
+      "nvidia-jetson-orin-nx-16gb"
+    ],
+    "attributes": [
+      "ai_tops",
+      "ai_tops_basis",
+      "module_power_min_w",
+      "module_power_max_w"
+    ]
+  },
+  "model": "claude-sonnet-5-5",
+  "provider": "claude",
+  "seconds": 2.6,
+  "answer": "Jetson Orin NX 16GB peaks at 157 TOPS in Super mode [EV-D0A45101F8].",
+  "notes": [
+    "The precision or sparsity basis is incomplete. Avoid a direct performance ranking.",
+    "Pair performance with the envelope for the same mode. A lower power cap may change performance."
+  ],
+  "products": [
+    {
+      "id": "nvidia-jetson-orin-nx-16gb",
+      "name": "Jetson Orin NX 16GB"
+    }
+  ],
+  "rows": [
+    {
+      "field": "ai_tops",
+      "label": "AI performance (TOPS)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "ai_tops",
+            "mode": "Base",
+            "value": "100 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-AB03648BC6",
+            "qualifiers": [
+              "basis: precision/sparsity not stated in datasheet"
+            ],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "ai_tops",
+            "mode": "Super",
+            "value": "157 TOPS",
+            "unit": "TOPS",
+            "evidence_id": "EV-D0A45101F8",
+            "qualifiers": [
+              "basis: INT8; sparsity not stated"
+            ],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "ai_tops_basis",
+      "label": "AI performance basis",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "ai_tops_basis",
+            "mode": "Super",
+            "value": "INT8; sparsity not stated",
+            "unit": null,
+            "evidence_id": "EV-C5D864CBE4",
+            "qualifiers": [
+              "matched summary figure '157 INT8 TOPS (Super mode)' to table value 157 TOPS"
+            ],
+            "method": "summary_regex"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "module_power_min_w",
+      "label": "Module power envelope min (W)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "module_power_min_w",
+            "mode": "Base",
+            "value": "10 W",
+            "unit": "W",
+            "evidence_id": "EV-634F159431",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "module_power_min_w",
+            "mode": "Super",
+            "value": "10 W",
+            "unit": "W",
+            "evidence_id": "EV-443F6540CD",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    },
+    {
+      "field": "module_power_max_w",
+      "label": "Module power envelope max (W)",
+      "cells": [
+        [
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Base",
+            "value": "25 W",
+            "unit": "W",
+            "evidence_id": "EV-ABEC6177D2",
+            "qualifiers": [],
+            "method": "table_cell"
+          },
+          {
+            "product_id": "nvidia-jetson-orin-nx-16gb",
+            "attribute_id": "module_power_max_w",
+            "mode": "Super",
+            "value": "40 W",
+            "unit": "W",
+            "evidence_id": "EV-C9FA7670C0",
+            "qualifiers": [],
+            "method": "table_cell"
+          }
+        ]
+      ]
+    }
+  ],
+  "decision_record": null,
+  "snapshot": "6fe87b10b3f0d08014682c1fc621aa95e65b362a7680e8f2ba1fed3a6c87c15a",
+  "grounding_check": {
+    "passed": true,
+    "citations": 7,
+    "scope": "Structured product, field, mode, unit and value references"
+  }
+}
